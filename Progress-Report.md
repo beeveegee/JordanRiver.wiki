@@ -14,9 +14,8 @@
   * [Dissolved Oxygen: WEAP Analysis](#dissolved oxygen: weap analysis)   
   * [Dissolved Oxygen: WEAP & Streeter Phelps](#dissolved oxygen: weap & streeter phelps)    
   * [Temperature: WEAP](#tempearture: weap)      
-* [Planning Ahead](#planning ahead)  
-* [Conclusion](#conclusion)  
-
+* [Conclusion](#conclusion)
+* [Appendix](#appendix)  
  
 <a name="purpose"/>
 ## Purpose  
@@ -103,7 +102,9 @@ A demonstration of the model will be conducted March 24, 2016 to show how the ob
 
 The group’s primary focus is to analyze dissolved oxygen levels in the Jordan River using WEAP or the Streeter-Phelps equation.  Management alternatives to meet the Department of Water Quality’s objectives will be evaluated and chosen based on our analysis.  If there is insufficient data, or we are unable to access the data from the Ambient Water Quality Monitoring System, the group will simulate high temperatures in the Jordan River and determine through various scenarios the best alternative to lower the temperature in the river.   
 
-## Appendix A: References  
+## Appendix  
+## References  
+  
 1.	Jordan River Total Maximum Daily Load Water Quality Study - Phase 1. Logan, Utah: Cirrus Ecological Solutions, LC, 5 June 2013. PDF.  
 2.	Salt Lake City County. "Blueprint Jordan River." Blueprint Jordan River. Salt Lake City County, Dec. 2008. Web. 01 Mar. 2016. <http://www.slco.org/blueprint/>.  
 3.	Salt Lake County. Watershed Public Opinion Survey. Rep. Salt Lake: Salt Lake County, 2015. Web< http://slco.org/watershed/pdf/2015PublicSurvey_Ful.pdf.>  
