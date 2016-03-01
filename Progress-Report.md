@@ -5,7 +5,7 @@
 **From:** Matthew Chaney, Manjot Kaur, Brittany Van Grouw  
 **Subject:** Progress Report   
 
-##### Table of Contents 
+## Table of Contents 
 * [Purpose](#purpose)  
 * [Introduction](#introduction)    
 * [Background](#background)    
