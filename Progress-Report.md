@@ -39,7 +39,7 @@ The DWQ has specified the beneficial water uses for the Jordan River as follows 
 
 Table 1.  
 | Classification | Description |  
-| --- | --- |   
+| :--- | :--- |   
 | Class 1C | Protected for domestic purposes with prior treatment by treatment processes as required by the Utah Division of Drinking Water |  
 | Class 2B | Protected for secondary contact recreation such as boating, wading, or similar uses |   
 | Class 3A | Protected for cold-water species of game fish and other cold water aquatic life, including the necessary aquatic organisms in their food chain. |  
