@@ -27,7 +27,8 @@ The Utah Department of Environmental Quality hired Cirrus Ecological Solutions t
 ## Background  
 The Jordan River flows north from Utah Lake to the wetlands of the Great Salt Lake. The river has approximately 51 miles stretch across three counties: Salt Lake, Utah and Davis [1][2]. Currently the river is heavily contaminated with toxic metal and considered impaired according to EPA standards. Although the Jordan River Corridor is home to thousands of resident many are unaware of the impairments of the river. Approximately every 5 years a survey is conducted to get a public perception of the river, public awareness has declined in the recent years[3].  The surveys were conducted in 2007, 2010 and 2015. In the 2010 survey majority of residents claimed to have known that the Jordan River has poor quality, however in the 2015 survey the public awareness declined significantly many residents did not know about the quality of the Jordan River, Figure 1 illustrates the awareness of impairment within the residents. 
 
-Figure     
+![Figure 1](https://github.com/beeveegee/JordanRiver/blob/master/Images/Awareness.of.Impairment.png)  
+Figure 1. Awareness of Jordan River Impairment [2]     
 
 Across the 51-mile stretch the Jordan River corridor is home to thousands of residents. Currently there are plans to clean up the Jordan River and restore it back to its  “natural” state. The city’s vision statement can be seen below.   
 
@@ -51,7 +52,13 @@ Table 1. Classification of Beneficial Uses[4]
 | Class 3D | Protected for waterfowl, shore birds and other water-oriented wildlife not included in classes 3A, 3B, or 3C, including the necessary aquatic organisms in their food chain |  
 | Class 4 | Protected for agricultural uses including irrigation of crops and stock watering |  
 
-The Jordan River was divided into eight water quality segments referred to as DWQ segments. Figure 2 in the Appendix shows the layout of the segments as well as the constituents that violate water quality regulations.  From the Jordan River TMDL, Figure 3 includes more detail of how these constituents affect the DWQ segments along the river. Dissolved oxygen affect Class 3B and 3C activities for DWQ segments 1 through 3.    
+The Jordan River was divided into eight water quality segments referred to as DWQ segments. Figure 2 in the Appendix shows the layout of the segments as well as the constituents that violate water quality regulations.  From the Jordan River TMDL, Figure 3 includes more detail of how these constituents affect the DWQ segments along the river. Dissolved oxygen affect Class 3B and 3C activities for DWQ segments 1 through 3.  
+
+![Figure 2](https://github.com/beeveegee/JordanRiver/blob/master/Images/TMDL%20impairments.png)  
+Figure 2. Location of DWQ segments and corresponding pollutant of concern  
+
+![Figure 3](https://github.com/beeveegee/JordanRiver/blob/master/Images/Impaired%20Beneficial%20Uses.png)  
+Figure 3. DWQ segments of Jordan River with corresponding impaired beneficial uses [1]   
 
 The stakeholder’s objectives as listed in the Jordan River TMDL were the following: 
  * “The purpose of this TMDL study is to define water quality endpoints that will restore the aquatic life beneficial use to segments impaired by OM and resultant low DO based upon the best information available.”  
@@ -70,6 +77,9 @@ The Jordan River has been studied and monitored by the DEQ extensively, Nathan L
 
 The goal of using the WEAP model is to use the temperature and BOD data to model the DO levels in the river, and then use the different scenarios to determine ways to improve the DO levels in the river. The group has developed multiple alternatives for the next steps of the project based on the outcome of data availability. Each option requires a basic schematic of the Jordan River Watershed Network in WEAP. A simple schematic has been created and is shown in Figure 4 in the Appendix.  This schematic was created using a shape file converted from a KMZ file provided by AECOM’s Water Resources Department in Salt Lake City. The shape file was imported into WEAP as a background to allow for easier creation of the schematic. The group plans to analyze DO levels in the Jordan River either using WEAP or WEAP in conjunction with the Streeter Phelps Equation. If the necessary data is not available to complete either of these analyses, high temperature levels will be analyzed in WEAP.  
 
+![Figure 4](https://github.com/beeveegee/JordanRiver/blob/master/Images/Basic%20WEAP%20Schematic.png)  
+Figure 4. Basic schematic for WEAP model with Rivers and Catchments
+
 ### DO: WEAP Analysis  
 
 Water quality modeling must be enabled to model water quality constituents such as DO, Biochemical Oxygen Demand, and Temperature. WEAP uses a built-in DO model to simulate changes to DO along the river. The DO model uses BOD as an input, therefore BOD data is necessary. The process to model BOD in WEAP requires temperature data (degrees Celsius) to be entered for each reach or modeled using WEAP[6].  If the AWQMS provides enough data to satisfy these requirements, this will be the primary method to model dissolved oxygen along the Jordan River.  
@@ -77,8 +87,8 @@ Water quality modeling must be enabled to model water quality constituents such 
 ### DO: WEAP & Streeter Phelps
 It is possible that WEAP is not capable of modeling DO. If this does occur, the group will utilize WEAP to calculate basic flow data for the Jordan River, input it into the Streeter Phelps equation, and conduct a regression analysis to determine the results of different scenarios to reduce the DO concentration in the Jordan River.  The Streeter Phelps oxygen-sag curve equation is listed below in Figure 5 where D is the saturation deficit, KD is the deoxygenation rate, KR is the reaeration rate, L0 is the initial oxygen demand of organic matter in the water (BOD), D0 is the initial oxygen deficit, and t is the elapsed time[7]. 
 
-![Figure 1](https://github.com/beeveegee/JordanRiver/blob/master/Images/Streeter.Phelps.Eq.png)   
-Figure 1. Streeter Phelps Equations[7]
+![Figure 5](https://github.com/beeveegee/JordanRiver/blob/master/Images/Streeter.Phelps.Eq.png)   
+Figure 5. Streeter Phelps Equations[7]
 
 ### Temperature: WEAP Analysis  
 
@@ -100,13 +110,4 @@ The group’s primary focus is to analyze dissolved oxygen levels in the Jordan 
 5.	Salt Lake City County. "Flood Control Engineering." Real-time Streamflow Totals-Flood Control. Salt Lake City County, n.d. Web. 01 Mar. 2016. <http://slco.org/flood-control/real-time-streamflow-totals/>.  
 6.	Sieber, Jack, and David Purkey. Water Evaluation And Planning System User Guide. Somerville, MA: Stockholm Environment Institute, U.S. Center, Aug. 2015. PDF.  
 7.	Benoit, Anthony G. "ENV 2101 - The Streeter-Phelps Equation." ENV 2101 Principles of Environmental Engineering. Environmental Engineering Technology at Three Rivers Community College, 04 June 2010. Web. 25 Feb. 2016. <http://environmentalet.hypermart.net/env2101/sagcurve.htm>.  
-
-![Figure 2](https://github.com/beeveegee/JordanRiver/blob/master/Images/TMDL%20impairments.png)  
-Figure 2. Location of DWQ segments and corresponding pollutant of concern  
-
-![Figure 3](https://github.com/beeveegee/JordanRiver/blob/master/Images/Impaired%20Beneficial%20Uses.png)  
-Figure 3. DWQ segments of Jordan River with corresponding impaired beneficial uses [1]  
-
-![Figure 4](https://github.com/beeveegee/JordanRiver/blob/master/Images/Basic%20WEAP%20Schematic.png)  
-Figure 4. Basic schematic for WEAP model with Rivers and Catchments
 
