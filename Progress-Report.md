@@ -38,7 +38,6 @@ The primary stakeholder for this project is the Utah Department of Environmental
 The DWQ has specified the beneficial water uses for the Jordan River as follows in Table 1.  
 
 Table 1. Classification of Beneficial Uses[4]  
-![Table 1](https://github.com/beeveegee/JordanRiver/blob/master/Images/Beneficial.Uses.Table.JPG)   
 
 | Classification | Description |  
 | :--- | :--- |   
