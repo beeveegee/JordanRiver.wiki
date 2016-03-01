@@ -63,7 +63,8 @@ Water quality modeling must be enabled to model water quality constituents such 
 ### DO: WEAP & Streeter Phelps
 It is possible that WEAP is not capable of modeling DO. If this does occur, the group will utilize WEAP to calculate basic flow data for the Jordan River, input it into the Streeter Phelps equation, and conduct a regression analysis to determine the results of different scenarios to reduce the DO concentration in the Jordan River.  The Streeter Phelps oxygen-sag curve equation is listed below in Figure 5 where D is the saturation deficit, KD is the deoxygenation rate, KR is the reaeration rate, L0 is the initial oxygen demand of organic matter in the water (BOD), D0 is the initial oxygen deficit, and t is the elapsed time[7]. 
 
-equation  
+![Figure 1](https://github.com/beeveegee/JordanRiver/blob/master/Images/Streeter.Phelps.Eq.png)   
+Figure 1. Streeter Phelps Equations[7]
 
 ### Temperature: WEAP Analysis  
 
@@ -86,5 +87,12 @@ The group’s primary focus is to analyze dissolved oxygen levels in the Jordan 
 6.	Sieber, Jack, and David Purkey. Water Evaluation And Planning System User Guide. Somerville, MA: Stockholm Environment Institute, U.S. Center, Aug. 2015. PDF.  
 7.	Benoit, Anthony G. "ENV 2101 - The Streeter-Phelps Equation." ENV 2101 Principles of Environmental Engineering. Environmental Engineering Technology at Three Rivers Community College, 04 June 2010. Web. 25 Feb. 2016. <http://environmentalet.hypermart.net/env2101/sagcurve.htm>.  
 
+![Figure 2](https://github.com/beeveegee/JordanRiver/blob/master/Images/TMDL%20impairments.png)  
+Figure 2. Location of DWQ segments and corresponding pollutant of concern  
 
+![Figure 3](https://github.com/beeveegee/JordanRiver/blob/master/Images/Impaired%20Beneficial%20Uses.png)  
+Figure 3. DWQ segments of Jordan River with corresponding impaired beneficial uses [1]  
+
+![Figure 4](https://github.com/beeveegee/JordanRiver/blob/master/Images/Basic%20WEAP%20Schematic.png)  
+Figure 4. Basic schematic for WEAP model with Rivers and Catchments
 
