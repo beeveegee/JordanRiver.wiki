@@ -37,8 +37,7 @@ The primary stakeholder for this project is the Utah Department of Environmental
 
 The DWQ has specified the beneficial water uses for the Jordan River as follows in Table 1.  
 
-Table 1. Classification of Beneficial Uses[4]  
-
+Table 1. Classification of Beneficial Uses[4]
 | Classification | Description |  
 | :--- | :--- |   
 | Class 1C | Protected for domestic purposes with prior treatment by treatment processes as required by the Utah Division of Drinking Water |  
