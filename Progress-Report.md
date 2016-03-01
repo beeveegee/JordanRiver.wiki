@@ -1,9 +1,9 @@
 
 ***
-**Date**	February 29, 2016  
-**To**	Steven J. Burian   
-**From**	Matthew Chaney, Manjot Kaur, Brittany Van Grouw  
-**Subject**	Progress Report   
+**Date:** February 29, 2016  
+**To:**	Steven J. Burian   
+**From:** Matthew Chaney, Manjot Kaur, Brittany Van Grouw  
+**Subject:** Progress Report   
 
 ##### Table of Contents 
 * [Purpose](#purpose)  
