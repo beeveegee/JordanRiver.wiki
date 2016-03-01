@@ -5,19 +5,21 @@
 **From**	Matthew Chaney, Manjot Kaur, Brittany Van Grouw  
 **Subject**	Progress Report   
 
-## Purpose:  
-The purpose of this progress report it to give an update on the project, as well as provide an outline of the project. The progress report consists of the following:  
- * Introduction  
- * Background  
- * Data Collection  
- * Methods/ Alternatives   
- * Dissolved Oxygen: WEAP Analysis  
- * Dissolved Oxygen: WEAP & Streeter Phelps  
- * Temperature: WEAP  
- * Planning Ahead  
- * Conclusion    
-
-The project’s objective is to provide the stakeholder, the Division of Environmental Quality (DEQ), with a WEAP model that assesses the dissolved oxygen levels of the Jordan River and to provide recommendations in order to reduce the impairment of the river.  A Github repository can be found on the following link:  <https://github.com/beeveegee/JordanRiver/wiki/>  
+##### Table of Contents 
+* [Purpose](#purpose)  
+* [Introduction](#introduction)    
+* [Background](#background)    
+* [Data Collection](#data collection)    
+* [Methods/ Alternatives](#methods/ alternatives)     
+** [Dissolved Oxygen: WEAP Analysis](#dissolved oxygen: weap analysis)    
+** [Dissolved Oxygen: WEAP & Streeter Phelps](dissolved oxygen: weap & streeter phelps]    
+** [Temperature: WEAP](#tempearture: weap)    
+* [Planning Ahead](#planning ahead)  
+* [Conclusion](#conclusion)      
+ 
+<a name="purpose"/>
+## Purpose  
+The purpose of this progress report it to give an update on the project, as well as provide an outline of the project.The project’s objective is to provide the stakeholder, the Division of Environmental Quality (DEQ), with a WEAP model that assesses the dissolved oxygen levels of the Jordan River and to provide recommendations in order to reduce the impairment of the river.  A Github repository can be found on the following link:  <https://github.com/beeveegee/JordanRiver/wiki/>  
 
 ## Introduction  
 The Utah Department of Environmental Quality hired Cirrus Ecological Solutions to conduct a Total Maximum Daily Load (TMDL) water quality study to analyze the levels of Dissolved Oxygen (DO), Total Dissolved Solids (TD), Escherichia coliform (E. coli), and water temperature (Temperature) in the Jordan River in Utah [1]The levels of these constituents violate water quality regulations that have been set by the state of Utah. The purpose of this project is to create a model for DO in the Jordan River using WEAP, and then evaluate different alternatives for improving the DO levels in the river.  
@@ -37,7 +39,8 @@ The primary stakeholder for this project is the Utah Department of Environmental
 
 The DWQ has specified the beneficial water uses for the Jordan River as follows in Table 1.  
 
-Table 1. Classification of Beneficial Uses[4]
+Table 1. Classification of Beneficial Uses[4]  
+
 | Classification | Description |  
 | :--- | :--- |   
 | Class 1C | Protected for domestic purposes with prior treatment by treatment processes as required by the Utah Division of Drinking Water |  
