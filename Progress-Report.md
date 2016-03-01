@@ -38,15 +38,15 @@ The primary stakeholder for this project is the Utah Department of Environmental
 The DWQ has specified the beneficial water uses for the Jordan River as follows in Table 1.  
 
 Table 1.  
-| Classification|Description| 
-| ------------- |:-------------:| 
-|Class 1C|Protected for domestic purposes with prior treatment by treatment processes as required by the Utah Division of Drinking Water|
-|Class 2B|Protected for secondary contact recreation such as boating, wading, or similar uses|
-|Class 3A|Protected for cold-water species of game fish and other cold water aquatic life, including the necessary aquatic organisms in their food chain.|
-|Class 3B|Protected for warm water species of game fish and other warm water aquatic life, including the necessary aquatic organisms in their food chain|
-|Class 3C|Protected for nongame fish and other aquatic life, included the necessary aquatic organisms in their food chain.|
-|Class 3D|Protected for waterfowl, shore birds and other water-oriented wildlife not included in classes 3A, 3B, or 3C, including the necessary aquatic organisms in their food chain|
-|Class 4|Protected for agricultural uses including irrigation of crops and stock watering|
+| Classification|Description|  
+| ------------- |:-------------:|   
+|Class 1C|Protected for domestic purposes with prior treatment by treatment processes as required by the Utah Division of Drinking Water|  
+|Class 2B|Protected for secondary contact recreation such as boating, wading, or similar uses|   
+|Class 3A|Protected for cold-water species of game fish and other cold water aquatic life, including the necessary aquatic organisms in their food chain.|  
+|Class 3B|Protected for warm water species of game fish and other warm water aquatic life, including the necessary aquatic organisms in their food chain|  
+|Class 3C|Protected for nongame fish and other aquatic life, included the necessary aquatic organisms in their food chain.|  
+|Class 3D|Protected for waterfowl, shore birds and other water-oriented wildlife not included in classes 3A, 3B, or 3C, including the necessary aquatic organisms in their food chain|  
+|Class 4|Protected for agricultural uses including irrigation of crops and stock watering|  
 
 The Jordan River was divided into eight water quality segments referred to as DWQ segments. Figure 2 in the Appendix shows the layout of the segments as well as the constituents that violate water quality regulations.  From the Jordan River TMDL, Figure 3 includes more detail of how these constituents affect the DWQ segments along the river. Dissolved oxygen affect Class 3B and 3C activities for DWQ segments 1 through 3.    
 
