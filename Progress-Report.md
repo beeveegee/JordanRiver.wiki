@@ -9,7 +9,7 @@
 * [Purpose](#purpose)  
 * [Introduction](#introduction)    
 * [Background](#background)    
-* [Data Collection](#data collection)    
+* [Data Collection](#data-collection)    
 * [Methods](#methods)     
   * [Dissolved Oxygen: WEAP Analysis](#dissolved oxygen: weap analysis)   
   * [Dissolved Oxygen: WEAP & Streeter Phelps](#dissolved oxygen: weap & streeter phelps)    
