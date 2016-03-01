@@ -34,9 +34,9 @@ Across the 51-mile stretch the Jordan River corridor is home to thousands of res
 
 >_“The Jordan River Corridor will become recognized as a valued regional amenity that brings people together and links them with the natural world, providing unique and memorable experiences for residents and visitors alike. With the Jordan River as its heart, this 50-mile-long greenway will connect the freshwater Utah Lake with the marshlands and saline waters of the vast and scenic Great Salt Lake. Meandering through the center of the highly urbanized Salt Lake Valley, the Jordan River corridor will be a continuous system of natural areas, recreation and nature trails, and parks, providing a wealth of opportunities for people to experience and learn about the natural world and enjoy the outdoors….Rundown industrial areas will be reborn into welcoming river centers where residents can enjoy a meal overlooking the river, take a rejuvenating walk during the lunch hour or rent recreational equipment. These “centers” will become places for community gathering and neighborhood renewal”[2]_  
 
-The basic idea is the city want to restore the Jordan River back to its natural state, however this project has a significant cost association.   
-	
-The primary stakeholder for this project is the Utah Department of Environmental Quality, specifically the Division of Water Quality (DWQ). “DEQ's mission is to safeguard public health and our quality of life by protecting and enhancing the environment. We implement State and federal environmental laws and work with individuals, community groups, and businesses to protect the quality of our air, land and water”.  
+The basic idea is that the city wants to restore the Jordan River back to its natural state, however this project has a significant cost association. The primary stakeholder for this project is the Utah Department of Environmental Quality, specifically the Division of Water Quality (DWQ).  
+
+>“DEQ's mission is to safeguard public health and our quality of life by protecting and enhancing the environment. We implement State and federal environmental laws and work with individuals, community groups, and businesses to protect the quality of our air, land and water”.  
 
 The DWQ has specified the beneficial water uses for the Jordan River as follows in Table 1.  
 
