@@ -10,12 +10,13 @@
 * [Introduction](#introduction)    
 * [Background](#background)    
 * [Data Collection](#data collection)    
-* [Methods/ Alternatives](#methods/ alternatives)     
-** [Dissolved Oxygen: WEAP Analysis](#dissolved oxygen: weap analysis)    
-** [Dissolved Oxygen: WEAP & Streeter Phelps](dissolved oxygen: weap & streeter phelps]    
-** [Temperature: WEAP](#tempearture: weap)    
+* [Methods](#methods)     
+  * [Dissolved Oxygen: WEAP Analysis](#dissolved oxygen: weap analysis)   
+  * [Dissolved Oxygen: WEAP & Streeter Phelps](#dissolved oxygen: weap & streeter phelps)    
+  * [Temperature: WEAP](#tempearture: weap)      
 * [Planning Ahead](#planning ahead)  
-* [Conclusion](#conclusion)      
+* [Conclusion](#conclusion)  
+
  
 <a name="purpose"/>
 ## Purpose  
