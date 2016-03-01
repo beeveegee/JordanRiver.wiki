@@ -1,7 +1,7 @@
-Date	February 29, 2016  
-To	Steven J. Burian   
-From	Matthew Chaney, Manjot Kaur, Brittany Van Grouw  
-Subject	Progress Report   
+**Date**	February 29, 2016  
+**To**	Steven J. Burian   
+**From**	Matthew Chaney, Manjot Kaur, Brittany Van Grouw  
+**Subject**	Progress Report   
 
 ## Purpose:  
 The purpose of this progress report it to give an update on the project, as well as provide an outline of the project. The progress report consists of the following:  
@@ -76,19 +76,3 @@ A demonstration of the model will be conducted March 24, 2016 to show how the ob
 ## Conclusion  
 
 The group’s primary focus is to analyze dissolved oxygen levels in the Jordan River using WEAP or the Streeter-Phelps equation.  Management alternatives to meet the Department of Water Quality’s objectives will be evaluated and chosen based on our analysis.  If there is insufficient data, or we are unable to access the data from the Ambient Water Quality Monitoring System, the group will simulate high temperatures in the Jordan River and determine through various scenarios the best alternative to lower the temperature in the river.   
-
-
-  
-
-
-
-
-
-  
-
- 
-
-
- 
-
-
