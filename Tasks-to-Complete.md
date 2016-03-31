@@ -2,16 +2,15 @@ March 31, 2016
 * Flow Stage width curves
 * Organize and Compile projected Climate Data  
        * Calculate:
-           * Average air temperature 
-           * Humidity
-           * Change factors
+           * Average air temperature   
+           * Humidity  
+           * Change factors  
 * Look at BOD   
-       * Compare actual data to calculated historical data
-           * Calibrate the calculated historical data somehow?
-           * Then use the calibrated functions to project future data
+       * Compare actual data to calculated historical data  
+           * Calibrate the calculated historical data somehow?  
+           * Then use the calibrated functions to project future data  
        * 4 Climate Change scenarios
 * Management Alternatives??  
-       * Need a proposed management alternative
-       
-
-         
+       * Need a proposed management alternative  
+       * Set a new BOD effluent standard for WWTP's to improve DO
+           * We could run a couple different possible effluent standards as our alternatives
