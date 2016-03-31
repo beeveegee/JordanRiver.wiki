@@ -1,3 +1,4 @@
+March 31, 2016
 * Flow Stage width curves
 * Organize and Compile projected Climate Data
        * Calculate:
@@ -10,5 +11,8 @@
            * Then use the calibrated functions to project future data
        * 4 Climate Change scenarios
 
+* Management Alternatives??
+       * Need a proposed management alternative
+       
 
          
