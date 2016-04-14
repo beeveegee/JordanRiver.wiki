@@ -14,3 +14,4 @@ March 31, 2016
        * Need a proposed management alternative  
        * Set a new BOD effluent standard for WWTP's to improve DO
            * We could run a couple different possible effluent standards as our alternatives
+           * Current standard is 25 mg/L average over any 30 day period
