@@ -56,7 +56,7 @@ The total maximum daily load report (TMDL) for the Jordan River was approved by 
 Finally, the report established the maximum permissible concentration of OM that could be tolerated and still maintain DO levels that fully support designated beneficial uses. According to their model, to reach the target DO levels the various sources of OM would need to reduce their loads between 27 and 54 percent. In order to accomplish this, significant investment will be required, as well as additional data to more accurately assess OM loading. Over the course of this project, our team will develop tools that can be used alongside the work that has already been done, as well as develop alternatives to improve the DO levels in the Jordan River.  
 
 # Methods
-
+In order to evaluate 
 ## Data Collection
 
 ### AWQMS
