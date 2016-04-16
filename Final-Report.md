@@ -56,7 +56,21 @@ The total maximum daily load report (TMDL) for the Jordan River was approved by 
 Finally, the report established the maximum permissible concentration of OM that could be tolerated and still maintain DO levels that fully support designated beneficial uses. According to their model, to reach the target DO levels the various sources of OM would need to reduce their loads between 27 and 54 percent. In order to accomplish this, significant investment will be required, as well as additional data to more accurately assess OM loading. Over the course of this project, our team will develop tools that can be used alongside the work that has already been done, as well as develop alternatives to improve the DO levels in the Jordan River.  
 
 # Methods
-In order to evaluate 
+
+
+
+
+Data Collection
+The historical Jordan River quality data was obtained through the Ambient Water Monitoring System (AWQMS). AWQMS is 
+
+The Jordan River has been studied and monitored by the DEQ extensively, Nathan Lunstad from the division of DEQ was contacted in order get access to the data. Mr. Lunstad suggested using the Ambient Water Quality Monitoring System (AWQMS). The system is a public system specifically designed for water quality data.
+
+
+ Stream flows for the WEAP model will be collected from United States Geological Survey (USGS) stream gauges and stream flow and rainfall historical data provided by Salt Lake County[5]. If necessary, weather data will be collected from NOAA and/or the iUTAH Gradients Along Mountain to Urban Transitions (GAMUT) monitoring sites.
+
+Methods
+
+The goal of using the WEAP model is to use the temperature and BOD data to model the DO levels in the river, and then use the different scenarios to determine ways to improve the DO levels in the river. The group has developed multiple alternatives for the next steps of the project based on the outcome of data availability. Each option requires a basic schematic of the Jordan River Watershed Network in WEAP. A simple schematic has been created and is shown in Figure 4 in the Appendix. This schematic was created using a shape file converted from a KMZ file provided by AECOM’s Water Resources Department in Salt Lake City. The shape file was imported into WEAP as a background to allow for easier creation of the schematic. The group plans to analyze DO levels in the Jordan River either using WEAP or WEAP in conjunction with the Streeter Phelps Equation. If the necessary data is not available to complete either of these analyses, high temperature levels will be analyzed in WEAP.
 ## Data Collection
 
 ### AWQMS
