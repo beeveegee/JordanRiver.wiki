@@ -25,7 +25,6 @@ The Jordan River is considered home to thousands of individuals and inhabits, th
 
 
 
-Although the Jordan River Corridor is home to thousands of resident many are unaware of the impairments of the river. Approximately every 5 years a survey is conducted to get a public perception of the river, public awareness has declined in the recent years[3]. The surveys were conducted in 2007, 2010 and 2015. In the 2010 survey majority of residents claimed to have known that the Jordan River has poor quality, however in the 2015 survey the public awareness declined significantly many residents did not know about the quality of the Jordan River, Figure 1 illustrates the awareness of impairment within the residents.
 
 
 
