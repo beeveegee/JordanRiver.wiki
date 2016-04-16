@@ -16,8 +16,12 @@
 # Abstract
 
 # Introduction
-
+The Utah Department of Environmental Quality hired Cirrus Ecological Solutions to conduct a Total Maximum Daily Load (TMDL) water quality study to analyze the levels of Dissolved Oxygen (DO), Total Dissolved Solids (TD), Escherichia coliform (E. coli), and water temperature (Temperature) in the Jordan River in Utah[1]. The levels of these constituents violate water quality regulations that have been set by the state of Utah. The purpose of this project is to create a model for DO in the Jordan River using WEAP, and then evaluate different alternatives for improving the DO levels in the river. The project consisted of a total of __ climate change alternatives. 
 # Background
+
+The Jordan River is considered home to thousands of individuals and inhabits, the river flows north from Utah Lake to the wetlands of the Great Salt Lake. The river has approximately 51 miles stretch across three counties: Salt Lake, Utah and Davis [1][2]. Currently the Jordan River is heavily contaminated with toxic metal and considered impaired according to EPA standards. Regulating contamination levels in the Jordan River becomes a complex issue due to the location of the river, multiple bodies of water diverge into the Jordan River such as: City Creek, Little Cottonwood, Big Cottonwood, Parleys, and Mill Creek. Other sources that discharge into the river include both point sources and non-point sources. The point sources include the wastewater municipalities while non-point sources include storm water runoff and public pollution. 
+
+
 
 # Methods
 
