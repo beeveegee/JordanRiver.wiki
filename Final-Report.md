@@ -61,16 +61,14 @@ Finally, the report established the maximum permissible concentration of OM that
 
 
 Data Collection
-The historical Jordan River quality data was obtained through the Ambient Water Monitoring System (AWQMS). AWQMS is 
-
-The Jordan River has been studied and monitored by the DEQ extensively, Nathan Lunstad from the division of DEQ was contacted in order get access to the data. Mr. Lunstad suggested using the Ambient Water Quality Monitoring System (AWQMS). The system is a public system specifically designed for water quality data.
-
-
- Stream flows for the WEAP model will be collected from United States Geological Survey (USGS) stream gauges and stream flow and rainfall historical data provided by Salt Lake County[5]. If necessary, weather data will be collected from NOAA and/or the iUTAH Gradients Along Mountain to Urban Transitions (GAMUT) monitoring sites.
+The historical Jordan River quality data was obtained through the Ambient Water Monitoring System (AWQMS). The AWQMS is complied by the DEQ. The AWQMS is a public system specifically designed for water quality data. BOD values were pulled across the stretch of the Jordan River from the system. Stream flows for the WEAP model were collected from United States Geological Survey (USGS) stream gauges and stream flow and rainfall historical data provided by Salt Lake County[5]. 
 
 Methods
 
-The goal of using the WEAP model is to use the temperature and BOD data to model the DO levels in the river, and then use the different scenarios to determine ways to improve the DO levels in the river. The group has developed multiple alternatives for the next steps of the project based on the outcome of data availability. Each option requires a basic schematic of the Jordan River Watershed Network in WEAP. A simple schematic has been created and is shown in Figure 4 in the Appendix. This schematic was created using a shape file converted from a KMZ file provided by AECOM’s Water Resources Department in Salt Lake City. The shape file was imported into WEAP as a background to allow for easier creation of the schematic. The group plans to analyze DO levels in the Jordan River either using WEAP or WEAP in conjunction with the Streeter Phelps Equation. If the necessary data is not available to complete either of these analyses, high temperature levels will be analyzed in WEAP.
+The goal of using the WEAP model is to use the temperature and BOD data to model the DO levels in the river, and then use the different scenarios to determine ways to improve the DO levels in the river. A series of alternatives were developed in order to evaluate the change in DO levels with different climate change scenarios. [DESCRIPTION OF SCENARIOS] 
+
+
+The group has developed multiple alternatives for the next steps of the project based on the outcome of data availability. Each option requires a basic schematic of the Jordan River Watershed Network in WEAP. A simple schematic has been created and is shown in Figure 4 in the Appendix. This schematic was created using a shape file converted from a KMZ file provided by AECOM’s Water Resources Department in Salt Lake City. The shape file was imported into WEAP as a background to allow for easier creation of the schematic. The group plans to analyze DO levels in the Jordan River either using WEAP or WEAP in conjunction with the Streeter Phelps Equation. If the necessary data is not available to complete either of these analyses, high temperature levels will be analyzed in WEAP.
 ## Data Collection
 
 ### AWQMS
@@ -91,5 +89,13 @@ The goal of using the WEAP model is to use the temperature and BOD data to model
 # Conclusion
 
 # References
-
+1.	Jordan River Total Maximum Daily Load Water Quality Study - Phase 1. Logan, Utah: Cirrus Ecological Solutions, LC, 5 June 2013. PDF.  
+2.	Salt Lake City County. "Blueprint Jordan River." Blueprint Jordan River. Salt Lake City County, Dec. 2008. Web. 01 Mar. 2016. <http://www.slco.org/blueprint/>.  
+3.	Salt Lake County. Watershed Public Opinion Survey. Rep. Salt Lake: Salt Lake County, 2015. Web< http://slco.org/watershed/pdf/2015PublicSurvey_Ful.pdf.>  
+4.	Salt Lake City County. "Watershed Planning and Restoration Program." Water Quality. Salt Lake City County, n.d. Web. 01 Mar. 2016. <http://slco.org/watershed/wtrQual/wqBenificial.html>.  
+5.	Salt Lake City County. "Flood Control Engineering." Real-time Streamflow Totals-Flood Control. Salt Lake City County, n.d. Web. 01 Mar. 2016. <http://slco.org/flood-control/real-time-streamflow-totals/>.  
+6.	Sieber, Jack, and David Purkey. Water Evaluation And Planning System User Guide. Somerville, MA: Stockholm Environment Institute, U.S. Center, Aug. 2015. PDF.  
+7.	Benoit, Anthony G. "ENV 2101 - The Streeter-Phelps Equation." ENV 2101 Principles of Environmental Engineering. Environmental Engineering Technology at Three Rivers Community College, 04 June 2010. Web. 25 Feb. 2016. <http://environmentalet.hypermart.net/env2101/sagcurve.htm>.  
+8.      http://www.wrcc.dri.edu/htmlfiles/westcomp.dp.html
+9.      http://www.utahcleanwater.org/jordan-river-watershed.html
 # Appendix
