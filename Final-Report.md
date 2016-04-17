@@ -61,7 +61,6 @@ Finally, the report established the maximum permissible concentration of OM that
 
 
 Data Collection
-The historical Jordan River quality data was obtained through the Ambient Water Monitoring System (AWQMS). The AWQMS is complied by the DEQ. The AWQMS is a public system specifically designed for water quality data. BOD values were pulled across the stretch of the Jordan River from the system. Stream flows for the WEAP model were collected from United States Geological Survey (USGS) stream gauges and stream flow and rainfall historical data provided by Salt Lake County[5]. 
 
 Methods
 
@@ -72,8 +71,12 @@ The group has developed multiple alternatives for the next steps of the project 
 ## Data Collection
 
 ### AWQMS
+The historical Jordan River quality data was obtained through the Ambient Water Monitoring System (AWQMS). The AWQMS is complied by the DEQ. The AWQMS is a public system specifically designed for water quality data. BOD values were pulled across the stretch of the Jordan River from the system. Stream flows for the WEAP model were collected from United States Geological Survey (USGS) stream gauges and stream flow and rainfall historical data provided by Salt Lake County[5]. 
 
 ### Projected Data
+In order to conduct a WEAP analysis on climate change scenarios from the Representative Concentration Pathways (RCP) were used. The RCP scenarios were designed by the Intergovernmental Panel on Climate Change(IPCC) in order to address mainly the affects of green house gas emissions. The IPCC came up with four main RCP scenarios, RCP8.5, RCP6, RCP4.5 and RCP2.6. “The RCP are based on assumptions about economic activity, energy sources, population growth and other socio-economic factors”[]. For the purposes of the WEAP analysis only RCP8.5 and RCP2.6 were considered. RCP2.6 takes into consideration a minimal climate change (temperature < 2ºC) while RCP8.5 is an extreme of global climate change. 
+
+
 * BCSD-CMIP5-Hydrology-Monthly 
  * Bias-Correction Spatial Disaggregation Coupled Model Intercomparison Project Phase 5
  * Describe RCP scenarios
@@ -85,7 +88,6 @@ The group has developed multiple alternatives for the next steps of the project 
 # Results
 
 # Discussion
-
 # Conclusion
 
 # References
