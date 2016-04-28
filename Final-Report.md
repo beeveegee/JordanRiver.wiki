@@ -66,12 +66,18 @@ Methods
 
 The goal of using the WEAP model is to use the temperature and BOD data to model the DO levels in the river, and then use the different scenarios to determine ways to improve the DO levels in the river. A series of alternatives were developed in order to evaluate the change in DO levels with different climate change scenarios. [DESCRIPTION OF SCENARIOS] 
 
+The group has developed multiple alternatives for the next steps of the project based on the outcome of data availability. Each option requires a basic schematic of the Jordan River Watershed Network in WEAP. A simple schematic has been created and is shown in Figure 4 in the Appendix. This schematic was created using a shape file converted from a KMZ file provided by AECOM’s Water Resources Department in Salt Lake City. The shape file was imported into WEAP as a background to allow for easier creation of the schematic. 
 
-The group has developed multiple alternatives for the next steps of the project based on the outcome of data availability. Each option requires a basic schematic of the Jordan River Watershed Network in WEAP. A simple schematic has been created and is shown in Figure 4 in the Appendix. This schematic was created using a shape file converted from a KMZ file provided by AECOM’s Water Resources Department in Salt Lake City. The shape file was imported into WEAP as a background to allow for easier creation of the schematic. The group plans to analyze DO levels in the Jordan River either using WEAP or WEAP in conjunction with the Streeter Phelps Equation. If the necessary data is not available to complete either of these analyses, high temperature levels will be analyzed in WEAP.
 ## Data Collection
 
+### Flow-Depth Curves
+[Matt's spiel]
+
+### Flows
+Stream flows for the WEAP model were collected from United States Geological Survey (USGS) stream gauges and stream flow and rainfall historical data provided by Salt Lake County[5]. 
+
 ### AWQMS
-The historical Jordan River quality data was obtained through the Ambient Water Monitoring System (AWQMS). The AWQMS is complied by the DEQ. The AWQMS is a public system specifically designed for water quality data. BOD values were pulled across the stretch of the Jordan River from the system. Stream flows for the WEAP model were collected from United States Geological Survey (USGS) stream gauges and stream flow and rainfall historical data provided by Salt Lake County[5]. 
+The historical Jordan River quality data was obtained through the Ambient Water Monitoring System (AWQMS). The AWQMS is complied by the DEQ. The AWQMS is a public system specifically designed for water quality data. BOD values were pulled across the stretch of the Jordan River from the system. 
 
 ### Projected Data
 In order to conduct a WEAP analysis on climate change scenarios from the Representative Concentration Pathways (RCP) were used. The RCP scenarios were designed by the Intergovernmental Panel on Climate Change(IPCC) in order to address mainly the affects of green house gas emissions. The IPCC came up with four main RCP scenarios, RCP8.5, RCP6, RCP4.5 and RCP2.6. “The RCP are based on assumptions about economic activity, energy sources, population growth and other socio-economic factors”[]. For the purposes of the WEAP analysis only RCP8.5 and RCP2.6 were considered. RCP2.6 takes into consideration a minimal climate change (temperature < 2ºC) while RCP8.5 is an extreme of global climate change. 
@@ -84,6 +90,21 @@ In order to conduct a WEAP analysis on climate change scenarios from the Represe
  * Reduced all monthly data for timeslice into 12 data points
 
 ## WEAP Model
+
+A simplified WEAP Model was constructed using eight catchments, eight streams, one demand node to represent Salt Lake City, and one waste water treatment plant to represent Central Valley Water Reclamation facility. Assumptions were made to account for nodes such as reservoirs, other waste water treatment plants, and other demand nodes. 
+
+### Catchments
+The catchments are used to determine how much runoff from the precipitation data is contributed to the streamflow of the river. 
+[Table of catchment data]
+
+### Rivers
+
+A shapefile was imported into WEAP from GIS to accurately portray the lengths and confluences of each stream. The eight streams that were modeled and their defining factors are listed in Table ______ below.
+[table of river data]
+
+
+
+ 
 
 # Results
 
