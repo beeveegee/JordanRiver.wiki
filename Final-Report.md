@@ -57,13 +57,6 @@ Finally, the report established the maximum permissible concentration of OM that
 
 # Methods
 
-
-
-
-Data Collection
-
-Methods
-
 The goal of using the WEAP model is to use the temperature and BOD data to model the DO levels in the river, and then use the different scenarios to determine ways to improve the DO levels in the river. A series of alternatives were developed in order to evaluate the change in DO levels with different climate change scenarios. [DESCRIPTION OF SCENARIOS] 
 
 The group has developed multiple alternatives for the next steps of the project based on the outcome of data availability. Each option requires a basic schematic of the Jordan River Watershed Network in WEAP. A simple schematic has been created and is shown in Figure 4 in the Appendix. This schematic was created using a shape file converted from a KMZ file provided by AECOM’s Water Resources Department in Salt Lake City. The shape file was imported into WEAP as a background to allow for easier creation of the schematic. 
@@ -101,6 +94,20 @@ The catchments are used to determine how much runoff from the precipitation data
 
 A shapefile was imported into WEAP from GIS to accurately portray the lengths and confluences of each stream. The eight streams that were modeled and their defining factors are listed in Table ______ below.
 [table of river data]
+
+### Water Quality
+
+The water quality constituents BOD, DO, and water temperature were modeled in all of the streams. The BOD and DO model require water temperature to have data inputted or modeled in WEAP. To model in WEAP, wind speed, air temperature, and humidity needed to be added into the model. Once added, the water temperature is calculated using equation [___], where ____ is _____ etc. 
+
+[water temperature equation]
+
+With water temperature, BOD and DO can be modeled within the program with equation ___ and ____.
+
+[insert/explain constants for BOD and DO equations]
+
+The historical BOD monthly average values were entered in the current accounts for the headflow. This was the concentration of the headflow in all of the scenarios. The BOD model within the program will simulate the BOD values that will occur along the stream based on the climate change scenarios. No DO data was entered in the model and the results are based off of the water temperature and the BOD model simulated within the program. 
+
+To model the effluent of Central Valley Water Reclamation facility, a demand node was added off of Mill Creek
 
 
 
