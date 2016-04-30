@@ -1,3 +1,14 @@
+April 30, 2016
+
+* Complete paper in Google Doc
+* Format in Word
+   * Post in Github
+* Format for Github Wiki
+* Upload necessary documents to Github
+   * R scripts
+   * Spreadsheets
+* Cleanup Github page
+
 March 31, 2016
 * Flow Stage width curves
 * Organize and Compile projected Climate Data  
