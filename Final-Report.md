@@ -122,6 +122,15 @@ Equation [5]: BOD Removal Rate
 
 ### Schematic
 
+The Jordan River Basin has been simplified to streamline the water quality modeling in WEAP. The basic structure of the model was developed using a shapefile of the major streams in Salt Lake County. This base model included eight catchments, eight rivers, one demand node and one wastewater treatment plant as shown in [Figure ___.](#label-me)
+
+Figure ___: WEAP Schematic of Jordan River Basin
+* insert image of figure
+
+Assumptions were made based on the scope of the problem to allow for these modifications to create the structure. Central Valley is located at the downstream end of Mill Creek. This effluent is the only point source in this analysis. To account for the other point sources within the basin, the historical BOD data was applied as headflow concentrations for each reach. This would allow for the climate change scenarios to effect the BOD model calculations for the entire reach.
+ 
+The two main reservoirs in Parleys Canyon, Mountain Dell and Little Dell, were not included in the model to facilitate basic water quality modeling in the streams. To accommodate this change, the demand node consumed 0% of the water. This allowed for maximum capacity of flow into the wastewater treatment plant, creating a worst case scenario of BOD concentration. Without the reservoirs, the diversion was unnecessary and removed from the model. 
+
 ### Current Accounts and Scenarios
 
 The Current Account scenario was set to the year 1980. This year was the earliest year of the climate change data that was acquired. All of the physical properties and historical data were applied to this scenario. Physical attributes such as reach length, flow-width-depth curves, catchment area, etc. were carried over to the main scenarios, RCP 2.6 and RCP 8.5. Historical data included average monthly headflows, BOD concentrations at headflows, average climate data for the basin, and precipitation data for catchments.
