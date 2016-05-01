@@ -1,3 +1,32 @@
+May 1, 2016
+
+Format/Enter into Wiki Final Paper
+* Abstract
+* Introduction
+* Background
+* Methods
+   * Data Collection
+       * Catchment Areas
+       * Streams
+       * Channel Geometry
+       * AWQMS
+       * Projected Data
+   * WEAP Model
+       * Calculations
+       * Schematic
+       * Current Account and Scenarios
+* Results
+* Discussion
+* Conclusion
+* References
+* Appendix
+    * Equations
+    * Additional Results
+
+
+
+
+
 April 30, 2016
 
 * Complete paper in Google Doc
