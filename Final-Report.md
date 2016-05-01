@@ -124,6 +124,12 @@ Equation [5]: BOD Removal Rate
 
 ### Current Accounts and Scenarios
 
+The Current Account scenario was set to the year 1980. This year was the earliest year of the climate change data that was acquired. All of the physical properties and historical data were applied to this scenario. Physical attributes such as reach length, flow-width-depth curves, catchment area, etc. were carried over to the main scenarios, RCP 2.6 and RCP 8.5. Historical data included average monthly headflows, BOD concentrations at headflows, average climate data for the basin, and precipitation data for catchments.
+ 
+The two main climate scenarios as discussed were RCP 2.6 and RCP 8.5. The main changes to these scenarios relative to the Current Account scenario are the addition of the projected climate data: precipitation, air temperature, wind speed, and relative humidity. From these data points, the water quality is calculated using WEAP’s Temperature Model, BOD Model, and DO Model. These models calculated the temperature, BOD and DO along each of the streams.
+ 
+Sub-scenarios were created under each RCP scenario. These sub-scenarios had the changes in the BOD effluent standard for the wastewater treatment plant. After multiple iterations, it was determined that the analysis would be a comparison between the current BOD effluent standard of 25 mg/L and the proposed BOD effluent standard of 15 mg/L. 
+
 # Results
 
 # Discussion
