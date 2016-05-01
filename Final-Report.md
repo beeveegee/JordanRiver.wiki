@@ -96,6 +96,29 @@ In order to conduct a WEAP analysis on climate change scenarios from the Represe
 ## WEAP Model
 
 ### Calculations
+The water quality constituents BOD, DO, and water temperature were modeled in all of the streams. The BOD and DO model require water temperature to have data inputted or modeled in WEAP. To model in WEAP, wind speed, air temperature, and humidity needed to be added into the model. Once added, the water temperature was calculated using simple mixing, a weighted average of water temperature of all flows such as groundwater, return flows, tributaries, and flows from upstream. If no temperature data is provided, it is calculated with the WEAP Temperature Model defined by Equation [1]. The equation is repeated and defined in [Appendix: Equations.](#equations)
+
+Equation [1]: Water Temperature
+* insert Equation 1 image
+
+With water temperature, BOD and DO were modeled within the program using Equation [2] and [3]. The following equations are repeated and defined in [Appendix: Equations.](#equations) Equation [2] is used to find the oxygen saturation for each segment which is estimated based on a function of water temperature. The Streeter-Phelps model, Equation [3] is used to calculate the oxygen concentrations from point source loads of BOD. In general, the Streeter-Phelps model for DO is more sensitive to changes in temperature than it is to changes in BOD. 
+
+Equation [2]: Oxygen Saturation
+* insert Equation 2 image
+
+Equation [3]: Streeter-Phelps Model
+* insert Equation 3 image
+
+BOD removal and the BOD removal rate are calculated in Equations [4] and [5]. These equations are repeated and defined in [Appendix: Equations.](#equations)
+
+Equation [4]: BOD Removal
+* insert Equation 4 image
+
+Equation [5]: BOD Removal Rate
+* insert Equation 5 image
+
+
+
 
 ### Schematic
 
