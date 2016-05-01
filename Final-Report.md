@@ -4,14 +4,24 @@
 * [Background](#background)    
 * [Methods](#methods)       
   * [Data Collection](#data-collection)   
+    * [Catchment Areas](#catchment-areas)
+    * [Streams](#streams)
+    * [Channel Geometry](#channel-geometry)
     * [AWQMS](#awqms)    
     * [Projected Data](#projected-data)  
   * [WEAP Model](#weap-model)
+    * [Calculations](#calculations)
+    * [Schematic](#schematic)
+    * [Current Account and Scenarios](#current-account-and-scenarios)
 * [Results](#results)
 * [Discussion](#discussion)    
 * [Conclusion](#conclusion)
 * [References](#references)
-* [Appendix](#appendix)  
+* [Appendix](#appendix) 
+  * [Equations](#equations)
+  * [Additional Results](#additional-results) 
+ 
+-----
 
 # Abstract
 
@@ -63,11 +73,12 @@ The group has developed multiple alternatives for the next steps of the project 
 
 ## Data Collection
 
-### Flow-Depth Curves
-[Matt's spiel]
+### Catchment Areas
 
-### Flows
+### Streams
 Stream flows for the WEAP model were collected from United States Geological Survey (USGS) stream gauges and stream flow and rainfall historical data provided by Salt Lake County[5]. 
+
+### Channel Geometry
 
 ### AWQMS
 The historical Jordan River quality data was obtained through the Ambient Water Monitoring System (AWQMS). The AWQMS is complied by the DEQ. The AWQMS is a public system specifically designed for water quality data. BOD values were pulled across the stretch of the Jordan River from the system. 
@@ -84,34 +95,11 @@ In order to conduct a WEAP analysis on climate change scenarios from the Represe
 
 ## WEAP Model
 
-A simplified WEAP Model was constructed using eight catchments, eight streams, one demand node to represent Salt Lake City, and one waste water treatment plant to represent Central Valley Water Reclamation facility. Assumptions were made to account for nodes such as reservoirs, other waste water treatment plants, and other demand nodes. 
+### Calculations
 
-### Catchments
-The catchments are used to determine how much runoff from the precipitation data is contributed to the streamflow of the river. 
-[Table of catchment data]
+### Schematic
 
-### Rivers
-
-A shapefile was imported into WEAP from GIS to accurately portray the lengths and confluences of each stream. The eight streams that were modeled and their defining factors are listed in Table ______ below.
-[table of river data]
-
-### Water Quality
-
-The water quality constituents BOD, DO, and water temperature were modeled in all of the streams. The BOD and DO model require water temperature to have data inputted or modeled in WEAP. To model in WEAP, wind speed, air temperature, and humidity needed to be added into the model. Once added, the water temperature is calculated using equation [___], where ____ is _____ etc. 
-
-[water temperature equation]
-
-With water temperature, BOD and DO can be modeled within the program with equation ___ and ____.
-
-[insert/explain constants for BOD and DO equations]
-
-The historical BOD monthly average values were entered in the current accounts for the headflow. This was the concentration of the headflow in all of the scenarios. The BOD model within the program will simulate the BOD values that will occur along the stream based on the climate change scenarios. No DO data was entered in the model and the results are based off of the water temperature and the BOD model simulated within the program. 
-
-To model the effluent of Central Valley Water Reclamation facility, a demand node was added off of Mill Creek
-
-
-
- 
+### Current Accounts and Scenarios
 
 # Results
 
@@ -128,4 +116,9 @@ To model the effluent of Central Valley Water Reclamation facility, a demand nod
 7.	Benoit, Anthony G. "ENV 2101 - The Streeter-Phelps Equation." ENV 2101 Principles of Environmental Engineering. Environmental Engineering Technology at Three Rivers Community College, 04 June 2010. Web. 25 Feb. 2016. <http://environmentalet.hypermart.net/env2101/sagcurve.htm>.  
 8.      http://www.wrcc.dri.edu/htmlfiles/westcomp.dp.html
 9.      http://www.utahcleanwater.org/jordan-river-watershed.html
+
 # Appendix
+
+## Equations
+
+## Additional Results
