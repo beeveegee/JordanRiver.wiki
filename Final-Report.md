@@ -181,6 +181,9 @@ The analyses of the results were separated to compare each individual scenario t
 Though the BOD decreases in the Jordan River, [Figure 13](#additional-results) and [Figure 14](#additional-results) shows minimal change in the DO concentration in the Jordan River for RCP 2.6/2.6BOD 15 and RCP 8.5/8.5 BOD 15 respectively. This can be attributed to how WEAP calculates DO. As discussed earlier, DO is more reliant on water temperature than BOD. Since BOD was the only change between RCP 2.6 and 2.6 BOD 15, and similarly with RCP 8.5, the changes are insignificant.
 
 # Conclusion
+The goal of this analysis was to determine if a new BOD effluent standard for Central Valley would increase the dissolved oxygen levels in the Jordan River. With an effluent standard of 15 mg/l, the BOD levels near the confluence of Mill Creek and the Jordan River decreased by 0.3 mg/L but the DO levels only increased by 0.1 mg/l. Due to the calculation methods of WEAP, water temperature has a greater impact on DO levels than the concentration of BOD in a stream. These results show that no change in the BOD effluent standard is recommended. 
+ 
+Further analysis should be conducted to validate this finding. The analysis can be extended further to include a more complex model that incorporates more point sources, non-point sources, and to account for the growth of Salt Lake City’s population and water demand. 
 
 # References
 1.	Jordan River Total Maximum Daily Load Water Quality Study - Phase 1. Logan, Utah: Cirrus Ecological Solutions, LC, 5 June 2013. PDF.  
