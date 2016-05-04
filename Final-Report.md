@@ -77,23 +77,41 @@ The catchments are used to determine how much runoff from the precipitation data
 ![](https://github.com/beeveegee/JordanRiver/blob/master/Images/Final%20Paper/Flowlocations.png)  
 Figure 3: Average Monthly Flows
 
+Table 2: Headflows  
+![](https://github.com/beeveegee/JordanRiver/blob/master/Images/Final%20Paper/Table%202%20Headflows.png)  
+
+Table 3: Crop Coefficients
+![](https://github.com/beeveegee/JordanRiver/blob/master/Images/Final%20Paper/Table%203%20Crop%20Coeff.png)  
+
 ### Streams
-Stream flows for the WEAP model were collected from United States Geological Survey (USGS) stream gauges and stream flow and rainfall historical data provided by Salt Lake County[5]. 
+A shapefile was imported into WEAP from GIS to accurately portray the lengths and confluences of each stream. The eight streams that were modeled and their defining factors are listed in Table 4 below.  
 
-### Channel Geometry
+Table 4: Stream Data  
+![](https://github.com/beeveegee/JordanRiver/blob/master/Images/Final%20Paper/Table%204%20Stream%20Data.png)  
 
-### AWQMS
-The historical Jordan River quality data was obtained through the Ambient Water Monitoring System (AWQMS). The AWQMS is complied by the DEQ. The AWQMS is a public system specifically designed for water quality data. BOD values were pulled across the stretch of the Jordan River from the system. 
+### Channel Geometry  
+Water quality modeling in WEAP requires a description of the channel geometry. The standard format for this data in WEAP is a flow-depth-width curve. These curves were developed using channel cross sections from UDOT bridge inspections. The latest available cross section was used for each stream where data was available and the program hydraulic toolbox was used to generate the curves using an assumed slope of 0.5% in most cases. Total reach lengths were calculated using ArcGIS, along with stream data downloaded from the Utah Automated Geographic Reference Center (AGRC).  
 
-### Projected Data
-In order to conduct a WEAP analysis on climate change scenarios from the Representative Concentration Pathways (RCP) were used. The RCP scenarios were designed by the Intergovernmental Panel on Climate Change(IPCC) in order to address mainly the affects of green house gas emissions. The IPCC came up with four main RCP scenarios, RCP8.5, RCP6, RCP4.5 and RCP2.6. “The RCP are based on assumptions about economic activity, energy sources, population growth and other socio-economic factors”[]. For the purposes of the WEAP analysis only RCP8.5 and RCP2.6 were considered. RCP2.6 takes into consideration a minimal climate change (temperature < 2ºC) while RCP8.5 is an extreme of global climate change. 
+### AWQMS  
+The historical Jordan River quality data was obtained through the Ambient Water Monitoring System (AWQMS). The AWQMS is compiled by the DEQ and is a public system specifically designed for water quality data. BOD values were pulled across the stretch of the Jordan River from the database. The data was then sort through using an R script that took the latitudes and longitudes of the data and plotted it on Google Earth; refer to Figure 4, below.  
 
+![](https://github.com/beeveegee/JordanRiver/blob/master/Images/Final%20Paper/GoogleE_BODStations.png)  
+Figure 4: AWQMS BOD data points  
 
-* BCSD-CMIP5-Hydrology-Monthly 
- * Bias-Correction Spatial Disaggregation Coupled Model Intercomparison Project Phase 5
- * Describe RCP scenarios
-* downscaled method : change factors
- * Reduced all monthly data for timeslice into 12 data points
+Table 5 below is a summary of the BOD data collected from the AWQMS. These data points were entered as BOD headflow concentrations in WEAP.  
+
+Table 5: AWQMS BOD Data  
+![](https://github.com/beeveegee/JordanRiver/blob/master/Images/Final%20Paper/Table%205%20BOD.png)  
+
+### Projected Data  
+In order to analyze climate change scenarios using WEAP, projected data from the Intergovernmental Panel on Climate Change (IPCC) were used in the model. The IPCC developed four different Representative Concentration Pathway (RCP) scenarios in order to address the varying effects of greenhouse gas emissions as shown in Figure 5.   The IPCC came up with four main RCP scenarios, RCP8.5, RCP6, RCP4.5 and RCP2.6. “The RCP are based on assumptions about economic activity, energy sources, population growth and other socio-economic factors”[10].For the purposes of the WEAP analysis only RCP2.6 and RCP8.5 were considered. RCP2.6 assumes a minimal amount of climate change (temperature < 2ºC) while RCP8.5 is an extreme of global climate change(temperature > 4.9ºC).  
+
+The climate data needed for the WEAP model included air temperature, wind speed, precipitation, and relative humidity. Average monthly data was downloaded from the downscaled CMIP5 climate and hydrology projections website, and sorted using an R script. Data was obtained for two locations, Parleys and the Salt Lake City Airport. The climate data from Salt Lake City Airport was used for the Jordan River and City Creek, and the data for Parleys was used for the rest of the mountainous streams.  
+
+The downloaded data included minimum air temperature, maximum air temperature, wind speed, and precipitation. The average air temperature was calculated between the minimum and maximum, and the relative humidity was calculated using the August-Roche-Magnus approximation [11]. The datasets were converted to csv files with a format compatible with WEAP. These csv files are located here.
+
+![](https://github.com/beeveegee/JordanRiver/blob/master/Images/Final%20Paper/ProjectedData_Chart.jpg)  
+Figure 6: RCP Scenarios  
 
 ## WEAP Model
 
