@@ -67,13 +67,15 @@ Finally, the report established the maximum permissible concentration of OM that
 
 # Methods
 
-The goal of using the WEAP model is to use the temperature and BOD data to model the DO levels in the river, and then use the different scenarios to determine ways to improve the DO levels in the river. A series of alternatives were developed in order to evaluate the change in DO levels with different climate change scenarios. [DESCRIPTION OF SCENARIOS] 
-
-The group has developed multiple alternatives for the next steps of the project based on the outcome of data availability. Each option requires a basic schematic of the Jordan River Watershed Network in WEAP. A simple schematic has been created and is shown in Figure 4 in the Appendix. This schematic was created using a shape file converted from a KMZ file provided by AECOM’s Water Resources Department in Salt Lake City. The shape file was imported into WEAP as a background to allow for easier creation of the schematic. 
+For the purposes of this project, the Stockholm Environment Institute’s Water Evaluation and Planning (WEAP) model was chosen for a water quality analysis of the Jordan River. To begin the modeling process, data was collected from various sources to input into WEAP. This data was managed in two different scenarios: historical and projected. The collection implementation, and calculation of the data is discussed further in the following sections.
 
 ## Data Collection
 
-### Catchment Areas
+### Catchment Areas  
+The catchments are used to determine how much runoff from the precipitation data is contributed to the streamflow of the river. Areas for each catchment were developed using the online USGS Streamstats program.  Headflows for each stream were derived from data available on the Salt Lake County Flood Control website, where average monthly flows are available. Including headflows for each stream in the model helped to reduce the number of errors WEAP was generating. These headflows are shown in table 2. Crop coefficients are listed in table 3.
+
+![](https://github.com/beeveegee/JordanRiver/blob/master/Images/Final%20Paper/Flowlocations.png)  
+Figure 3: Average Monthly Flows
 
 ### Streams
 Stream flows for the WEAP model were collected from United States Geological Survey (USGS) stream gauges and stream flow and rainfall historical data provided by Salt Lake County[5]. 
