@@ -160,13 +160,25 @@ The two main climate scenarios as discussed were RCP 2.6 and RCP 8.5. The main c
 Sub-scenarios were created under each RCP scenario. These sub-scenarios had the changes in the BOD effluent standard for the wastewater treatment plant. After multiple iterations, it was determined that the analysis would be a comparison between the current BOD effluent standard of 25 mg/L and the proposed BOD effluent standard of 15 mg/L. 
 
 # Results
+After running the model, the results were reviewed in detail. It was determined that to better show the effects that climate change has on the Jordan River, the data was plotted every 10 years. In addition, August was chosen as the main month of consideration due to it being a late summer month. As the TMDL depicted, DO deficits are generally greatest in the late summer and early fall. 
+ 
+Figure 9 and Figure 10 represents the BOD and DO levels in the Jordan River just downstream of the confluence with Mill Creek. This region was chosen as the BOD concentration will be at its peak near the effluent of the wastewater treatment plant. 
+
+[image of graph]
+Figure 8: BOD in  the Jordan River: RCP2.6 vs. RCP8.5
+
+
+[image of graph]
+Figure 9: DO in the Jordan River: RCP2.6 vs RCP8.5
+
+The remaining results are listed in the [Appendix: Additional Results.](#additional-results) These results include comparing the BOD and DO levels between RCP scenarios to their sub scenario that has the adjusted BOD effluent concentration standard changed. In addition, DO and BOD levels between the RCP 2.6 and RCP 8.5 was plotted to display the impact that climate change has on the Jordan River. 
 
 # Discussion
-To showcase the effects of the climate change scenario had on the Jordan River, [Figure 10.](#additional-results) was created. This relative comparison of water temperature between RCP 2.6 (top) and RCP 8.5 (bottom) shows how RCP 2.6 peaks and starts to decline while the RCP 8.5 scenario is steadily increasing. 
+To showcase the effects of the climate change scenario had on the Jordan River, [Figure 10](#additional-results) was created. This relative comparison of water temperature between RCP 2.6 (top) and RCP 8.5 (bottom) shows how RCP 2.6 peaks and starts to decline while the RCP 8.5 scenario is steadily increasing. 
 
-The analyses of the results were separated to compare each individual scenario to their corresponding BOD effluent change scenario. [Figure 11.](#additional-results) is a graph of BOD concentration in the Jordan River based on the two scenarios RCP 2.6 and 2.6 BOD 15. This graph shows how the effluent change of 15 mg/L decreases the BOD in the Jordan River near the effluent by approximately 0.3 mg/L across the time frame. This result is also reciprocated in [Figure 12.](#additional-results), a graph of RCP 8.5 and 8.5 BOD 15. 
+The analyses of the results were separated to compare each individual scenario to their corresponding BOD effluent change scenario. [Figure 11](#additional-results) is a graph of BOD concentration in the Jordan River based on the two scenarios RCP 2.6 and 2.6 BOD 15. This graph shows how the effluent change of 15 mg/L decreases the BOD in the Jordan River near the effluent by approximately 0.3 mg/L across the time frame. This result is also reciprocated in [Figure 12](#additional-results), a graph of RCP 8.5 and 8.5 BOD 15. 
 
-Though the BOD decreases in the Jordan River, [Figure 13.](#additional-results) and [Figure 14.](#additional-results) shows minimal change in the DO concentration in the Jordan River for RCP 2.6/2.6BOD 15 and RCP 8.5/8.5 BOD 15 respectively. This can be attributed to how WEAP calculates DO. As discussed earlier, DO is more reliant on water temperature than BOD. Since BOD was the only change between RCP 2.6 and 2.6 BOD 15, and similarly with RCP 8.5, the changes are insignificant.
+Though the BOD decreases in the Jordan River, [Figure 13](#additional-results) and [Figure 14](#additional-results) shows minimal change in the DO concentration in the Jordan River for RCP 2.6/2.6BOD 15 and RCP 8.5/8.5 BOD 15 respectively. This can be attributed to how WEAP calculates DO. As discussed earlier, DO is more reliant on water temperature than BOD. Since BOD was the only change between RCP 2.6 and 2.6 BOD 15, and similarly with RCP 8.5, the changes are insignificant.
 
 # Conclusion
 
