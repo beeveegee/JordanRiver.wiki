@@ -172,9 +172,9 @@ The remaining results are listed in the [Appendix: Additional Results.](#additio
 # Discussion
 To showcase the effects of the climate change scenario had on the Jordan River, [Figure 10](#figure10) was created. This relative comparison of water temperature between RCP 2.6 (top) and RCP 8.5 (bottom) shows how RCP 2.6 peaks and starts to decline while the RCP 8.5 scenario is steadily increasing. 
 
-The analyses of the results were separated to compare each individual scenario to their corresponding BOD effluent change scenario. [Figure 11](#additional-results) is a graph of BOD concentration in the Jordan River based on the two scenarios RCP 2.6 and 2.6 BOD 15. This graph shows how the effluent change of 15 mg/L decreases the BOD in the Jordan River near the effluent by approximately 0.3 mg/L across the time frame. This result is also reciprocated in [Figure 12](#additional-results), a graph of RCP 8.5 and 8.5 BOD 15. 
+The analyses of the results were separated to compare each individual scenario to their corresponding BOD effluent change scenario. [Figure 11](#figure11) is a graph of BOD concentration in the Jordan River based on the two scenarios RCP 2.6 and 2.6 BOD 15. This graph shows how the effluent change of 15 mg/L decreases the BOD in the Jordan River near the effluent by approximately 0.3 mg/L across the time frame. This result is also reciprocated in [Figure 12](#figure12), a graph of RCP 8.5 and 8.5 BOD 15. 
 
-Though the BOD decreases in the Jordan River, [Figure 13](#additional-results) and [Figure 14](#additional-results) shows minimal change in the DO concentration in the Jordan River for RCP 2.6/2.6BOD 15 and RCP 8.5/8.5 BOD 15 respectively. This can be attributed to how WEAP calculates DO. As discussed earlier, DO is more reliant on water temperature than BOD. Since BOD was the only change between RCP 2.6 and 2.6 BOD 15, and similarly with RCP 8.5, the changes are insignificant.
+Though the BOD decreases in the Jordan River, [Figure 13](#figure13) and [Figure 14](#figure14) shows minimal change in the DO concentration in the Jordan River for RCP 2.6/2.6BOD 15 and RCP 8.5/8.5 BOD 15 respectively. This can be attributed to how WEAP calculates DO. As discussed earlier, DO is more reliant on water temperature than BOD. Since BOD was the only change between RCP 2.6 and 2.6 BOD 15, and similarly with RCP 8.5, the changes are insignificant.
 
 # Conclusion
 The goal of this analysis was to determine if a new BOD effluent standard for Central Valley would increase the dissolved oxygen levels in the Jordan River. With an effluent standard of 15 mg/l, the BOD levels near the confluence of Mill Creek and the Jordan River decreased by 0.3 mg/L but the DO levels only increased by 0.1 mg/l. Due to the calculation methods of WEAP, water temperature has a greater impact on DO levels than the concentration of BOD in a stream. These results show that no change in the BOD effluent standard is recommended. 
@@ -222,14 +222,14 @@ The removal rate is influenced by multiple factors: temperature (T), settling ve
 ![](https://github.com/beeveegee/JordanRiver/blob/master/Images/Final%20Paper/RelTemp.jpg)<a name="figure10"></a>  
 Figure 10  Relative graph of Water Temperature: RCP 2.6 vs. RCP 8.5  
 
-![](https://github.com/beeveegee/JordanRiver/blob/master/Images/Final%20Paper/2.6BOD.jpg)  
+![](https://github.com/beeveegee/JordanRiver/blob/master/Images/Final%20Paper/2.6BOD.jpg)<a name="figure11"></a>  
 Figure 11: Graph of BOD: RCP 2.6 vs. 2.6 BOD 15  
 
-![](https://github.com/beeveegee/JordanRiver/blob/master/Images/Final%20Paper/8.5BOD.jpg)  
+![](https://github.com/beeveegee/JordanRiver/blob/master/Images/Final%20Paper/8.5BOD.jpg)<a name="figure12"></a>  
 Figure 12: Graph of BOD: RCP8.5 vs. 8.5 BOD 15  
 
-![](https://github.com/beeveegee/JordanRiver/blob/master/Images/Final%20Paper/2.6DO.jpg)  
+![](https://github.com/beeveegee/JordanRiver/blob/master/Images/Final%20Paper/2.6DO.jpg)<a name="figure13"></a>  
 Figure 13: Graph of DO: RCP 2.6 vs. 2.6 BOD 15  
 
-![](https://github.com/beeveegee/JordanRiver/blob/master/Images/Final%20Paper/8.5DO.jpg)  
+![](https://github.com/beeveegee/JordanRiver/blob/master/Images/Final%20Paper/8.5DO.jpg)<a name="figure14"></a>  
 Figure 14: Graph of DO: RCP8.5 vs. 8.5 BOD 15  
