@@ -61,14 +61,6 @@ The Jordan River was divided into eight water quality segments referred to as DW
 **Table 2. DWQ segments of Jordan River with corresponding impaired beneficial uses [1]**  
 ![Table 2](https://github.com/beeveegee/JordanRiver/blob/master/Images/Impaired%20Beneficial%20Uses.png "Table 2")  
  
-The stakeholder’s objectives as listed in the Jordan River TMDL were the following: 
- * “The purpose of this TMDL study is to define water quality endpoints that will restore the aquatic life beneficial use to segments impaired by OM and resultant low DO based upon the best information available.”  
- * “Future studies are needed to help refine our understanding of OM sources, loading and habitat limitations to the Jordan River.”  
-The Results of the Jordan River TMDL presented the following:  
-
-The total maximum daily load report (TMDL) for the Jordan River was approved by the EPA in June 2013. According the report major concerns for the Jordan River are associated with the organic matter and the dissolved oxygen levels of river. Violations for temperature and total dissolved solids also exist, however this is solely due to natural causes. The model they used for their study showed a strong relationship between Total Organic Matter (OM) and DO.  The only section of the Jordan River listed as impaired for DO is downstream of the surplus canal, which is north of 2100 south in Salt Lake City. DO deficits occur year round, but are generally greatest in late summer and early fall. The sources of OM pollution they examined included point sources and nonpoint sources. They also projected future OM loads, which were based mainly on population growth.  
-
-Finally, the report established the maximum permissible concentration of OM that could be tolerated and still maintain DO levels that fully support designated beneficial uses. According to their model, to reach the target DO levels the various sources of OM would need to reduce their loads between 27 and 54 percent. In order to accomplish this, significant investment will be required, as well as additional data to more accurately assess OM loading. Over the course of this project, our team will develop tools that can be used alongside the work that has already been done, as well as develop alternatives to improve the DO levels in the Jordan River.  
 
 # Methods
 
@@ -230,16 +222,16 @@ The removal rate is influenced by multiple factors: temperature (T), settling ve
 ## Additional Results
 
 <a name="figure8"></a>![](https://github.com/beeveegee/JordanRiver/blob/master/Images/Final%20Paper/RelTemp.jpg)  
-**Figure 10  Relative graph of Water Temperature: RCP 2.6 vs. RCP 8.5**  
+**Figure 8  Relative graph of Water Temperature: RCP 2.6 vs. RCP 8.5**  
 
 <a name="figure9"></a>![](https://github.com/beeveegee/JordanRiver/blob/master/Images/Final%20Paper/2.6BOD.jpg)  
-**Figure 11: Graph of BOD: RCP 2.6 vs. 2.6 BOD 15**  
+**Figure 9: Graph of BOD: RCP 2.6 vs. 2.6 BOD 15**  
 
 <a name="figure10"></a>![](https://github.com/beeveegee/JordanRiver/blob/master/Images/Final%20Paper/8.5BOD.jpg)  
-**Figure 12: Graph of BOD: RCP8.5 vs. 8.5 BOD 15**  
+**Figure 10: Graph of BOD: RCP8.5 vs. 8.5 BOD 15**  
 
 <a name="figure11"></a>![](https://github.com/beeveegee/JordanRiver/blob/master/Images/Final%20Paper/2.6DO.jpg)  
-**Figure 13: Graph of DO: RCP 2.6 vs. 2.6 BOD 15**  
+**Figure 11: Graph of DO: RCP 2.6 vs. 2.6 BOD 15**  
 
 <a name="figure12"></a>![](https://github.com/beeveegee/JordanRiver/blob/master/Images/Final%20Paper/8.5DO.jpg)  
-**Figure 14: Graph of DO: RCP8.5 vs. 8.5 BOD 15**  
+**Figure 12: Graph of DO: RCP8.5 vs. 8.5 BOD 15**  
