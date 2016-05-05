@@ -197,4 +197,25 @@ Further analysis should be conducted to validate this finding. The analysis can 
 
 ## Equations
 
+Equation [1]: Water Temperature 
+![](https://github.com/beeveegee/JordanRiver/blob/master/Images/Final%20Paper/WaterTempEqn.PNG)  
+
+The first term on the right-hand side is the upstream heat input to the stream segment with constant volume, V (m3), flow Qi (m3/time), and temperature, Ti at the upstream node. The second term is the net radiation input, Rn, to the control volume with density rho, and Cp the specific heat of water and H (m), the mean water depth of the stream segment. The third term is the atmospheric long-wave radiation into the control volume, with the Stefan-Boltzmann constant, Tair the air temperature (C), a, a coefficient to account for atmospheric attenuation and reflection and the air vapor pressure, eair. The fourth term is the heat leaving the control volume, while the fifth term is the long-wave radiation of the water that leaves the control. The sixth and seventh terms are the conduction of heat to the air and the removal of heat from the stream due to evaporation. The terms f(u) and g(u) are wind functions, and D is the vapor pressure deficit. The temperature, Ti+1 is solved for the downstream node with a fourth-order Runge-Kutta and is the boundary condition temperature for the next reach.
+
+Equation [2]: Oxygen Saturation  
+![](https://github.com/beeveegee/JordanRiver/blob/master/Images/Final%20Paper/OxygenSaturationEqn.PNG)  
+
+Equation [3]: Streeter-Phelps Model  
+![](https://github.com/beeveegee/JordanRiver/blob/master/Images/Final%20Paper/ModifiedStreeter.PNG)  
+
+Where in Equation [2] and [3] OS is Oxygen Saturation and T is water temperature. Constants in Equation [3] are kd = 0.4, ka = 0.95, and kr = 0.4 which represent decomposition, the reaction, and the re-aeration rates respectively in units (1/day). L is the reach length (m), U the velocity of the water in the reach, O is the oxygen concentration (mg/l) at the top of the reach and BODIN is the concentration of the pollutant loading (mg/l) at the top of the reach. 
+
+Equation [4]: BOD Removal  
+![](https://github.com/beeveegee/JordanRiver/blob/master/Images/Final%20Paper/BODRemoval.PNG)  
+
+Where krBOD is represented in Equation [5]: Removal Rate.    
+![](https://github.com/beeveegee/JordanRiver/blob/master/Images/Final%20Paper/kbod.PNG)  
+
+The removal rate is influenced by multiple factors: temperature (T), settling velocity of the particles (s), and water depth (H). 
+
 ## Additional Results
