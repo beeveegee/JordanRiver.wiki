@@ -41,7 +41,7 @@ The TMDL for the Jordan River was approved by the EPA in June 2013. The report�
  
 The DWQ has specified the beneficial water uses for the Jordan River as follows in Table 1.
 
-Table 1. Classification of Beneficial Uses[4]  
+**Table 1. Classification of Beneficial Uses[4]**  
 
 | Classification | Description |  
 | :--- | :--- |   
@@ -56,9 +56,9 @@ Table 1. Classification of Beneficial Uses[4]
 The Jordan River was divided into eight water quality segments referred to as DWQ segments. Figure 1 shows the layout of the segments as well as the constituents that violate water quality regulations. From the Jordan River TMDL, Figure 2 includes more detail of how these constituents affect the DWQ segments along the river. Dissolved oxygen affect Class 3B and 3C activities for DWQ segments 1 and 2. 
 
 ![Figure 2](https://github.com/beeveegee/JordanRiver/blob/master/Images/TMDL%20impairments.png "Figure 2")  
-Figure 2. Location of DWQ segments and corresponding pollutant of concern  
+**Figure 2. Location of DWQ segments and corresponding pollutant of concern**  
 
-Table 2. DWQ segments of Jordan River with corresponding impaired beneficial uses [1]  
+**Table 2. DWQ segments of Jordan River with corresponding impaired beneficial uses [1]**  
 ![Table 2](https://github.com/beeveegee/JordanRiver/blob/master/Images/Impaired%20Beneficial%20Uses.png "Table 2")  
  
 The stakeholder’s objectives as listed in the Jordan River TMDL were the following: 
@@ -80,18 +80,18 @@ For the purposes of this project, the Stockholm Environment Institute’s Water 
 The catchments are used to determine how much runoff from the precipitation data is contributed to the streamflow of the river. Areas for each catchment were developed using the online USGS Streamstats program.  Headflows for each stream were derived from data available on the Salt Lake County Flood Control website, where average monthly flows are available. Including headflows for each stream in the model helped to reduce the number of errors WEAP was generating. These headflows are shown in table 3. Crop coefficients are listed in table 4.
 
 ![Figure 3](https://github.com/beeveegee/JordanRiver/blob/master/Images/Final%20Paper/Flowlocations.png "Figure 3")  
-Figure 3: Average Monthly Flows
+**Figure 3: Average Monthly Flows**
 
-Table 3: Headflows  
+**Table 3: Headflows**  
 ![Table 3](https://github.com/beeveegee/JordanRiver/blob/master/Images/Final%20Paper/Table%202%20Headflows.png "Table 3")  
 
-Table 4: Crop Coefficients
+**Table 4: Crop Coefficients**
 ![Table 4](https://github.com/beeveegee/JordanRiver/blob/master/Images/Final%20Paper/Table%203%20Crop%20Coeff.png "Table 4")  
 
 ### Streams
 A shapefile was imported into WEAP from GIS to accurately portray the lengths and confluences of each stream. The eight streams that were modeled and their defining factors are listed in Table 5 below.  
 
-Table 5: Stream Data  
+**Table 5: Stream Data**  
 ![Table 5](https://github.com/beeveegee/JordanRiver/blob/master/Images/Final%20Paper/Table%204%20Stream%20Data.png "Table 5")  
 
 ### Channel Geometry  
@@ -101,11 +101,11 @@ Water quality modeling in WEAP requires a description of the channel geometry. T
 The historical Jordan River quality data was obtained through the Ambient Water Monitoring System (AWQMS). The AWQMS is compiled by the DEQ and is a public system specifically designed for water quality data. BOD values were pulled across the stretch of the Jordan River from the database. The data was then sort through using an R script that took the latitudes and longitudes of the data and plotted it on Google Earth; refer to Figure 4, below.  
 
 ![](https://github.com/beeveegee/JordanRiver/blob/master/Images/Final%20Paper/GoogleE_BODStations.png)  
-Figure 4: AWQMS BOD data points  
+**Figure 4: AWQMS BOD data points**  
 
 Table 6 below is a summary of the BOD data collected from the AWQMS. These data points were entered as BOD headflow concentrations in WEAP.  
 
-Table 6: AWQMS BOD Data  
+**Table 6: AWQMS BOD Data**  
 ![Table 6](https://github.com/beeveegee/JordanRiver/blob/master/Images/Final%20Paper/Table%205%20BOD.png "Table 6")  
 
 ### Projected Data  
@@ -116,30 +116,30 @@ The climate data needed for the WEAP model included air temperature, wind speed,
 The downloaded data included minimum air temperature, maximum air temperature, wind speed, and precipitation. The average air temperature was calculated between the minimum and maximum, and the relative humidity was calculated using the August-Roche-Magnus approximation [7]. The datasets were converted to csv files with a format compatible with WEAP. These csv files are located [here](https://github.com/beeveegee/JordanRiver/tree/master/Data/Projected%20Climate%20Data).
 
 ![Figure 6](https://github.com/beeveegee/JordanRiver/blob/master/Images/Final%20Paper/ProjectedData_Chart.jpg "Figure 6")    
-Figure 6: RCP Scenarios  
+**Figure 6: RCP Scenarios**  
 
 ## WEAP Model
 
 ### Calculations
 The water quality constituents BOD, DO, and water temperature were modeled in all of the streams. The BOD and DO model require water temperature to have data inputted or modeled in WEAP. To model in WEAP, wind speed, air temperature, and humidity needed to be added into the model. Once added, the water temperature was calculated using simple mixing, a weighted average of water temperature of all flows such as groundwater, return flows, tributaries, and flows from upstream. If no temperature data is provided, it is calculated with the WEAP Temperature Model defined by Equation 1. The equation is repeated and defined in [Appendix: Equations.](#equations)
 
-Equation 1: Water Temperature  
+**Equation 1: Water Temperature**  
 ![Equation 1](https://github.com/beeveegee/JordanRiver/blob/master/Images/Final%20Paper/WaterTempEqn.PNG "Equation 1")  
 
 With water temperature, BOD and DO were modeled within the program using Equation 2 and 3. The following equations are repeated and defined in [Appendix: Equations.](#equations) Equation 2 is used to find the oxygen saturation for each segment which is estimated based on a function of water temperature. The Streeter-Phelps model, Equation 3 is used to calculate the oxygen concentrations from point source loads of BOD. In general, the Streeter-Phelps model for DO is more sensitive to changes in temperature than it is to changes in BOD. 
 
-Equation 2: Oxygen Saturation  
+**Equation 2: Oxygen Saturation**  
 ![Equation 2](https://github.com/beeveegee/JordanRiver/blob/master/Images/Final%20Paper/OxygenSaturationEqn.PNG "Equation 2")  
 
-Equation 3: Streeter-Phelps Model  
+**Equation 3: Streeter-Phelps Model**  
 ![Equation 3](https://github.com/beeveegee/JordanRiver/blob/master/Images/Final%20Paper/ModifiedStreeter.PNG "Equation 3")  
 
 BOD removal and the BOD removal rate are calculated in Equations 4 and 5. These equations are repeated and defined in [Appendix: Equations.](#equations)  
 
-Equation [4]: BOD Removal  
+**Equation 4: BOD Removal**
 ![](https://github.com/beeveegee/JordanRiver/blob/master/Images/Final%20Paper/BODRemoval.PNG)  
 
-Equation [5]: BOD Removal Rate  
+**Equation 5: BOD Removal Rate**
 ![](https://github.com/beeveegee/JordanRiver/blob/master/Images/Final%20Paper/kbod.PNG)  
 
 ### Schematic
@@ -147,7 +147,7 @@ Equation [5]: BOD Removal Rate
 The Jordan River Basin has been simplified to streamline the water quality modeling in WEAP. The basic structure of the model was developed using a shapefile of the major streams in Salt Lake County. This base model included eight catchments, eight rivers, one demand node and one wastewater treatment plant as shown in Figure 8.
 
 ![](https://github.com/beeveegee/JordanRiver/blob/master/Images/Final%20Paper/Schematic.png)  
-Figure 8: WEAP Schematic of Jordan River Basin  
+**Figure 8: WEAP Schematic of Jordan River Basin**  
 
 Assumptions were made based on the scope of the problem to allow for these modifications to create the structure. Central Valley is located at the downstream end of Mill Creek. This effluent is the only point source in this analysis. To account for the other point sources within the basin, the historical BOD data was applied as headflow concentrations for each reach. This would allow for the climate change scenarios to effect the BOD model calculations for the entire reach.
  
@@ -167,10 +167,10 @@ After running the model, the results were reviewed in detail. It was determined 
 Figure 9 and Figure 10 represents the BOD and DO levels in the Jordan River just downstream of the confluence with Mill Creek. This region was chosen as the BOD concentration will be at its peak near the effluent of the wastewater treatment plant. 
 
 ![](https://github.com/beeveegee/JordanRiver/blob/master/Images/Final%20Paper/RCPBOD.jpg)  
-Figure 8: BOD in  the Jordan River: RCP2.6 vs. RCP8.5  
+**Figure 8: BOD in  the Jordan River: RCP2.6 vs. RCP8.5**  
 
 ![](https://github.com/beeveegee/JordanRiver/blob/master/Images/Final%20Paper/RCPDO.jpg)  
-Figure 9: DO in the Jordan River: RCP2.6 vs RCP8.5  
+**Figure 9: DO in the Jordan River: RCP2.6 vs RCP8.5**  
 
 The remaining results are listed in the [Appendix: Additional Results.](#additional-results) These results include comparing the BOD and DO levels between RCP scenarios to their sub scenario that has the adjusted BOD effluent concentration standard changed. In addition, DO and BOD levels between the RCP 2.6 and RCP 8.5 was plotted to display the impact that climate change has on the Jordan River. 
 
@@ -205,23 +205,23 @@ Further analysis should be conducted to validate this finding. The analysis can 
 
 ## Equations
 
-Equation [1]: Water Temperature 
+**Equation 1: Water Temperature**
 ![](https://github.com/beeveegee/JordanRiver/blob/master/Images/Final%20Paper/WaterTempEqn.PNG)  
 
 The first term on the right-hand side is the upstream heat input to the stream segment with constant volume, V (m3), flow Qi (m3/time), and temperature, Ti at the upstream node. The second term is the net radiation input, Rn, to the control volume with density rho, and Cp the specific heat of water and H (m), the mean water depth of the stream segment. The third term is the atmospheric long-wave radiation into the control volume, with the Stefan-Boltzmann constant, Tair the air temperature (C), a, a coefficient to account for atmospheric attenuation and reflection and the air vapor pressure, eair. The fourth term is the heat leaving the control volume, while the fifth term is the long-wave radiation of the water that leaves the control. The sixth and seventh terms are the conduction of heat to the air and the removal of heat from the stream due to evaporation. The terms f(u) and g(u) are wind functions, and D is the vapor pressure deficit. The temperature, Ti+1 is solved for the downstream node with a fourth-order Runge-Kutta and is the boundary condition temperature for the next reach.
 
-Equation [2]: Oxygen Saturation  
+**Equation 2: Oxygen Saturation**  
 ![](https://github.com/beeveegee/JordanRiver/blob/master/Images/Final%20Paper/OxygenSaturationEqn.PNG)  
 
-Equation [3]: Streeter-Phelps Model  
+**Equation 3: Streeter-Phelps Model**      
 ![](https://github.com/beeveegee/JordanRiver/blob/master/Images/Final%20Paper/ModifiedStreeter.PNG)  
 
-Where in Equation [2] and [3] OS is Oxygen Saturation and T is water temperature. Constants in Equation [3] are kd = 0.4, ka = 0.95, and kr = 0.4 which represent decomposition, the reaction, and the re-aeration rates respectively in units (1/day). L is the reach length (m), U the velocity of the water in the reach, O is the oxygen concentration (mg/l) at the top of the reach and BODIN is the concentration of the pollutant loading (mg/l) at the top of the reach. 
+Where in Equation 2 and 3 OS is Oxygen Saturation and T is water temperature. Constants in Equation 3 are kd = 0.4, ka = 0.95, and kr = 0.4 which represent decomposition, the reaction, and the re-aeration rates respectively in units (1/day). L is the reach length (m), U the velocity of the water in the reach, O is the oxygen concentration (mg/l) at the top of the reach and BODIN is the concentration of the pollutant loading (mg/l) at the top of the reach. 
 
-Equation [4]: BOD Removal  
+**Equation 4: BOD Removal**  
 ![](https://github.com/beeveegee/JordanRiver/blob/master/Images/Final%20Paper/BODRemoval.PNG)  
 
-Where krBOD is represented in Equation [5]: Removal Rate.    
+Where krBOD is represented in Equation 5: Removal Rate.
 ![](https://github.com/beeveegee/JordanRiver/blob/master/Images/Final%20Paper/kbod.PNG)  
 
 The removal rate is influenced by multiple factors: temperature (T), settling velocity of the particles (s), and water depth (H). 
