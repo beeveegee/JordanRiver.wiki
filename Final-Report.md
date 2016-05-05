@@ -94,6 +94,14 @@ A shapefile was imported into WEAP from GIS to accurately portray the lengths an
 **Table 5: Stream Data**  
 <a href="url"><img src="https://github.com/beeveegee/JordanRiver/blob/master/Images/Final%20Paper/Table%204%20Stream%20Data.png" align="left" width="400" ></a>  
 
+
+
+
+
+
+
+
+
 ### Channel Geometry  
 Water quality modeling in WEAP requires a description of the channel geometry. The standard format for this data in WEAP is a flow-depth-width curve. These curves were developed using channel cross sections from UDOT bridge inspections. The latest available cross section was used for each stream where data was available and the program hydraulic toolbox was used to generate the curves using an assumed slope of 0.5% in most cases. Total reach lengths were calculated using ArcGIS, along with stream data downloaded from the Utah Automated Geographic Reference Center (AGRC).  
 
