@@ -55,8 +55,8 @@ The DWQ has specified the beneficial water uses for the Jordan River as follows 
 
 The Jordan River was divided into eight water quality segments referred to as DWQ segments. Figure 1 shows the layout of the segments as well as the constituents that violate water quality regulations. From the Jordan River TMDL, Figure 2 includes more detail of how these constituents affect the DWQ segments along the river. Dissolved oxygen affect Class 3B and 3C activities for DWQ segments 1 and 2. 
 
-![Figure 2](https://github.com/beeveegee/JordanRiver/blob/master/Images/TMDL%20impairments.png "Figure 2")  
-**Figure 2. Location of DWQ segments and corresponding pollutant of concern**  
+![Figure 1](https://github.com/beeveegee/JordanRiver/blob/master/Images/TMDL%20impairments.png "Figure 1")  
+**Figure 1. Location of DWQ segments and corresponding pollutant of concern**  
 
 **Table 2. DWQ segments of Jordan River with corresponding impaired beneficial uses [1]**  
 ![Table 2](https://github.com/beeveegee/JordanRiver/blob/master/Images/Impaired%20Beneficial%20Uses.png "Table 2")  
@@ -77,10 +77,10 @@ For the purposes of this project, the Stockholm Environment Institute’s Water 
 ## Data Collection
 
 ### Catchment Areas  
-The catchments are used to determine how much runoff from the precipitation data is contributed to the streamflow of the river. Areas for each catchment were developed using the online USGS Streamstats program.  Headflows for each stream were derived from data available on the Salt Lake County Flood Control website, where average monthly flows are available. Including headflows for each stream in the model helped to reduce the number of errors WEAP was generating. These headflows are shown in table 3. Crop coefficients are listed in table 4.
+The catchments are used to determine how much runoff from the precipitation data is contributed to the streamflow of the river. Areas for each catchment were developed using the online USGS Streamstats program.  Headflows for each stream were derived from data available on the Salt Lake County Flood Control website, where average monthly flows are available. Figure 2 shows the flow station locations from Salt Lake County Flood Control. Including headflows for each stream in the model helped to reduce the number of errors WEAP was generating. These headflows are shown in Table 3. Crop coefficients are listed in Table 4.
 
-![Figure 3](https://github.com/beeveegee/JordanRiver/blob/master/Images/Final%20Paper/Flowlocations.png "Figure 3")  
-**Figure 3: Average Monthly Flows**
+![Figure 2](https://github.com/beeveegee/JordanRiver/blob/master/Images/Final%20Paper/Flowlocations.png "Figure 2")  
+**Figure 2: Average Monthly Flows**
 
 **Table 3: Headflows**  
 ![Table 3](https://github.com/beeveegee/JordanRiver/blob/master/Images/Final%20Paper/Table%202%20Headflows.png "Table 3")  
@@ -99,10 +99,10 @@ A shapefile was imported into WEAP from GIS to accurately portray the lengths an
 Water quality modeling in WEAP requires a description of the channel geometry. The standard format for this data in WEAP is a flow-depth-width curve. These curves were developed using channel cross sections from UDOT bridge inspections. The latest available cross section was used for each stream where data was available and the program hydraulic toolbox was used to generate the curves using an assumed slope of 0.5% in most cases. Total reach lengths were calculated using ArcGIS, along with stream data downloaded from the Utah Automated Geographic Reference Center (AGRC).  
 
 ### AWQMS  
-The historical Jordan River quality data was obtained through the Ambient Water Monitoring System (AWQMS). The AWQMS is compiled by the DEQ and is a public system specifically designed for water quality data. BOD values were pulled across the stretch of the Jordan River from the database. The data was then sort through using an R script that took the latitudes and longitudes of the data and plotted it on Google Earth; refer to Figure 4, below.  
+The historical Jordan River quality data was obtained through the Ambient Water Monitoring System (AWQMS). The AWQMS is compiled by the DEQ and is a public system specifically designed for water quality data. BOD values were pulled across the stretch of the Jordan River from the database. The data was then sort through using an R script that took the latitudes and longitudes of the data and plotted it on Google Earth; refer to Figure 3, below.  
 
 ![](https://github.com/beeveegee/JordanRiver/blob/master/Images/Final%20Paper/GoogleE_BODStations.png)  
-**Figure 4: AWQMS BOD data points**  
+**Figure 3: AWQMS BOD data points**  
 
 Table 6 below is a summary of the BOD data collected from the AWQMS. These data points were entered as BOD headflow concentrations in WEAP.  
 
@@ -110,14 +110,14 @@ Table 6 below is a summary of the BOD data collected from the AWQMS. These data 
 ![Table 6](https://github.com/beeveegee/JordanRiver/blob/master/Images/Final%20Paper/Table%205%20BOD.png "Table 6")  
 
 ### Projected Data  
-In order to analyze climate change scenarios using WEAP, projected data from the Intergovernmental Panel on Climate Change (IPCC) were used in the model. The IPCC developed four different Representative Concentration Pathway (RCP) scenarios in order to address the varying effects of greenhouse gas emissions as shown in Figure 5.   The IPCC came up with four main RCP scenarios, RCP8.5, RCP6, RCP4.5 and RCP2.6. “The RCP are based on assumptions about economic activity, energy sources, population growth and other socio-economic factors”[12].For the purposes of the WEAP analysis only RCP2.6 and RCP8.5 were considered. RCP2.6 assumes a minimal amount of climate change (temperature < 2ºC) while RCP8.5 is an extreme of global climate change(temperature > 4.9ºC).  
+In order to analyze climate change scenarios using WEAP, projected data from the Intergovernmental Panel on Climate Change (IPCC) were used in the model. The IPCC developed four different Representative Concentration Pathway (RCP) scenarios in order to address the varying effects of greenhouse gas emissions as shown in Figure 4.   The IPCC came up with four main RCP scenarios, RCP8.5, RCP6, RCP4.5 and RCP2.6. “The RCP are based on assumptions about economic activity, energy sources, population growth and other socio-economic factors”[12].For the purposes of the WEAP analysis only RCP2.6 and RCP8.5 were considered. RCP2.6 assumes a minimal amount of climate change (temperature < 2ºC) while RCP8.5 is an extreme of global climate change(temperature > 4.9ºC).  
 
 The climate data needed for the WEAP model included air temperature, wind speed, precipitation, and relative humidity. Average monthly data was downloaded from the downscaled CMIP5 climate and hydrology projections website, and sorted using an R script. Data was obtained for two locations, Parleys and the Salt Lake City Airport. The climate data from Salt Lake City Airport was used for the Jordan River and City Creek, and the data for Parleys was used for the rest of the mountainous streams.  
 
 The downloaded data included minimum air temperature, maximum air temperature, wind speed, and precipitation. The average air temperature was calculated between the minimum and maximum, and the relative humidity was calculated using the August-Roche-Magnus approximation [7]. The datasets were converted to csv files with a format compatible with WEAP. These csv files are located [here](https://github.com/beeveegee/JordanRiver/tree/master/Data/Projected%20Climate%20Data).
 
-![Figure 6](https://github.com/beeveegee/JordanRiver/blob/master/Images/Final%20Paper/ProjectedData_Chart.jpg "Figure 6")    
-**Figure 6: RCP Scenarios**  
+![Figure 4](https://github.com/beeveegee/JordanRiver/blob/master/Images/Final%20Paper/ProjectedData_Chart.jpg "Figure 4")    
+**Figure 4: RCP Scenarios**  
 
 ## WEAP Model
 
@@ -145,10 +145,10 @@ BOD removal and the BOD removal rate are calculated in Equations 4 and 5. These 
 
 ### Schematic
 
-The Jordan River Basin has been simplified to streamline the water quality modeling in WEAP. The basic structure of the model was developed using a shapefile of the major streams in Salt Lake County. This base model included eight catchments, eight rivers, one demand node and one wastewater treatment plant as shown in Figure 8.
+The Jordan River Basin has been simplified to streamline the water quality modeling in WEAP. The basic structure of the model was developed using a shapefile of the major streams in Salt Lake County. This base model included eight catchments, eight rivers, one demand node and one wastewater treatment plant as shown in Figure 5.
 
 ![](https://github.com/beeveegee/JordanRiver/blob/master/Images/Final%20Paper/Schematic.png)  
-**Figure 8: WEAP Schematic of Jordan River Basin**  
+**Figure 5: WEAP Schematic of Jordan River Basin**  
 
 Assumptions were made based on the scope of the problem to allow for these modifications to create the structure. Central Valley is located at the downstream end of Mill Creek. This effluent is the only point source in this analysis. To account for the other point sources within the basin, the historical BOD data was applied as headflow concentrations for each reach. This would allow for the climate change scenarios to effect the BOD model calculations for the entire reach.
  
@@ -165,22 +165,22 @@ Sub-scenarios were created under each RCP scenario. These sub-scenarios had the 
 # Results
 After running the model, the results were reviewed in detail. It was determined that to better show the effects that climate change has on the Jordan River, the data was plotted every 10 years. In addition, August was chosen as the main month of consideration due to it being a late summer month. As the TMDL depicted, DO deficits are generally greatest in the late summer and early fall. 
  
-Figure 9 and Figure 10 represents the BOD and DO levels in the Jordan River just downstream of the confluence with Mill Creek. This region was chosen as the BOD concentration will be at its peak near the effluent of the wastewater treatment plant. 
+Figure 6 and Figure 7 represents the BOD and DO levels in the Jordan River just downstream of the confluence with Mill Creek. This region was chosen as the BOD concentration will be at its peak near the effluent of the wastewater treatment plant. 
 
 ![](https://github.com/beeveegee/JordanRiver/blob/master/Images/Final%20Paper/RCPBOD.jpg)  
-**Figure 8: BOD in  the Jordan River: RCP2.6 vs. RCP8.5**  
+**Figure 6: BOD in  the Jordan River: RCP2.6 vs. RCP8.5**  
 
 ![](https://github.com/beeveegee/JordanRiver/blob/master/Images/Final%20Paper/RCPDO.jpg)  
-**Figure 9: DO in the Jordan River: RCP2.6 vs RCP8.5**  
+**Figure 7: DO in the Jordan River: RCP2.6 vs RCP8.5**  
 
 The remaining results are listed in the [Appendix: Additional Results.](#additional-results) These results include comparing the BOD and DO levels between RCP scenarios to their sub scenario that has the adjusted BOD effluent concentration standard changed. In addition, DO and BOD levels between the RCP 2.6 and RCP 8.5 was plotted to display the impact that climate change has on the Jordan River. 
 
 # Discussion
-To showcase the effects of the climate change scenario had on the Jordan River, [Figure 10](#figure10) was created. This relative comparison of water temperature between RCP 2.6 (top) and RCP 8.5 (bottom) shows how RCP 2.6 peaks and starts to decline while the RCP 8.5 scenario is steadily increasing. 
+To showcase the effects of the climate change scenario had on the Jordan River, [Figure 8](#figure8) was created. This relative comparison of water temperature between RCP 2.6 (top) and RCP 8.5 (bottom) shows how RCP 2.6 peaks and starts to decline while the RCP 8.5 scenario is steadily increasing. 
 
-The analyses of the results were separated to compare each individual scenario to their corresponding BOD effluent change scenario. [Figure 11](#figure11) is a graph of BOD concentration in the Jordan River based on the two scenarios RCP 2.6 and 2.6 BOD 15. This graph shows how the effluent change of 15 mg/L decreases the BOD in the Jordan River near the effluent by approximately 0.3 mg/L across the time frame. This result is also reciprocated in [Figure 12](#figure12), a graph of RCP 8.5 and 8.5 BOD 15. 
+The analyses of the results were separated to compare each individual scenario to their corresponding BOD effluent change scenario. [Figure 9](#figure9) is a graph of BOD concentration in the Jordan River based on the two scenarios RCP 2.6 and 2.6 BOD 15. This graph shows how the effluent change of 15 mg/L decreases the BOD in the Jordan River near the effluent by approximately 0.3 mg/L across the time frame. This result is also reciprocated in [Figure 10](#figure10), a graph of RCP 8.5 and 8.5 BOD 15. 
 
-Though the BOD decreases in the Jordan River, [Figure 13](#figure13) and [Figure 14](#figure14) shows minimal change in the DO concentration in the Jordan River for RCP 2.6/2.6BOD 15 and RCP 8.5/8.5 BOD 15 respectively. This can be attributed to how WEAP calculates DO. As discussed earlier, DO is more reliant on water temperature than BOD. Since BOD was the only change between RCP 2.6 and 2.6 BOD 15, and similarly with RCP 8.5, the changes are insignificant.
+Though the BOD decreases in the Jordan River, [Figure 11](#figure11) and [Figure 12](#figure12) shows minimal change in the DO concentration in the Jordan River for RCP 2.6/2.6BOD 15 and RCP 8.5/8.5 BOD 15 respectively. This can be attributed to how WEAP calculates DO. As discussed earlier, DO is more reliant on water temperature than BOD. Since BOD was the only change between RCP 2.6 and 2.6 BOD 15, and similarly with RCP 8.5, the changes are insignificant.
 
 # Conclusion
 The goal of this analysis was to determine if a new BOD effluent standard for Central Valley would increase the dissolved oxygen levels in the Jordan River. With an effluent standard of 15 mg/l, the BOD levels near the confluence of Mill Creek and the Jordan River decreased by 0.3 mg/L but the DO levels only increased by 0.1 mg/l. Due to the calculation methods of WEAP, water temperature has a greater impact on DO levels than the concentration of BOD in a stream. These results show that no change in the BOD effluent standard is recommended. 
@@ -229,17 +229,17 @@ The removal rate is influenced by multiple factors: temperature (T), settling ve
 
 ## Additional Results
 
-<a name="figure10"></a>![](https://github.com/beeveegee/JordanRiver/blob/master/Images/Final%20Paper/RelTemp.jpg)  
+<a name="figure8"></a>![](https://github.com/beeveegee/JordanRiver/blob/master/Images/Final%20Paper/RelTemp.jpg)  
 **Figure 10  Relative graph of Water Temperature: RCP 2.6 vs. RCP 8.5**  
 
-<a name="figure11"></a>![](https://github.com/beeveegee/JordanRiver/blob/master/Images/Final%20Paper/2.6BOD.jpg)  
+<a name="figure9"></a>![](https://github.com/beeveegee/JordanRiver/blob/master/Images/Final%20Paper/2.6BOD.jpg)  
 **Figure 11: Graph of BOD: RCP 2.6 vs. 2.6 BOD 15**  
 
-<a name="figure12"></a>![](https://github.com/beeveegee/JordanRiver/blob/master/Images/Final%20Paper/8.5BOD.jpg)  
+<a name="figure10"></a>![](https://github.com/beeveegee/JordanRiver/blob/master/Images/Final%20Paper/8.5BOD.jpg)  
 **Figure 12: Graph of BOD: RCP8.5 vs. 8.5 BOD 15**  
 
-<a name="figure13"></a>![](https://github.com/beeveegee/JordanRiver/blob/master/Images/Final%20Paper/2.6DO.jpg)  
+<a name="figure11"></a>![](https://github.com/beeveegee/JordanRiver/blob/master/Images/Final%20Paper/2.6DO.jpg)  
 **Figure 13: Graph of DO: RCP 2.6 vs. 2.6 BOD 15**  
 
-<a name="figure14"></a>![](https://github.com/beeveegee/JordanRiver/blob/master/Images/Final%20Paper/8.5DO.jpg)  
+<a name="figure12"></a>![](https://github.com/beeveegee/JordanRiver/blob/master/Images/Final%20Paper/8.5DO.jpg)  
 **Figure 14: Graph of DO: RCP8.5 vs. 8.5 BOD 15**  
