@@ -134,7 +134,7 @@ Equation 2: Oxygen Saturation
 Equation 3: Streeter-Phelps Model  
 ![Equation 3](https://github.com/beeveegee/JordanRiver/blob/master/Images/Final%20Paper/ModifiedStreeter.PNG "Equation 3")  
 
-BOD removal and the BOD removal rate are calculated in Equations [4] and [5]. These equations are repeated and defined in [Appendix: Equations.](#equations)  
+BOD removal and the BOD removal rate are calculated in Equations 4 and 5. These equations are repeated and defined in [Appendix: Equations.](#equations)  
 
 Equation [4]: BOD Removal  
 ![](https://github.com/beeveegee/JordanRiver/blob/master/Images/Final%20Paper/BODRemoval.PNG)  
