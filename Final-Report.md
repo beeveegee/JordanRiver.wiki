@@ -187,15 +187,19 @@ The goal of this analysis was to determine if a new BOD effluent standard for Ce
 Further analysis should be conducted to validate this finding. The analysis can be extended further to include a more complex model that incorporates more point sources, non-point sources, and to account for the growth of Salt Lake City’s population and water demand. 
 
 # References
-1.	Jordan River Total Maximum Daily Load Water Quality Study - Phase 1. Logan, Utah: Cirrus Ecological Solutions, LC, 5 June 2013. PDF.  
-2.	Salt Lake City County. "Blueprint Jordan River." Blueprint Jordan River. Salt Lake City County, Dec. 2008. Web. 01 Mar. 2016. <http://www.slco.org/blueprint/>.  
-3.	Salt Lake County. Watershed Public Opinion Survey. Rep. Salt Lake: Salt Lake County, 2015. Web< http://slco.org/watershed/pdf/2015PublicSurvey_Ful.pdf.>  
-4.	Salt Lake City County. "Watershed Planning and Restoration Program." Water Quality. Salt Lake City County, n.d. Web. 01 Mar. 2016. <http://slco.org/watershed/wtrQual/wqBenificial.html>.  
-5.	Salt Lake City County. "Flood Control Engineering." Real-time Streamflow Totals-Flood Control. Salt Lake City County, n.d. Web. 01 Mar. 2016. <http://slco.org/flood-control/real-time-streamflow-totals/>.  
+1.	Jordan River Total Maximum Daily Load Water Quality Study - Phase 1. Logan, Utah: Cirrus Ecological Solutions, LC, 5 June 2013. PDF. 
+2.	Salt Lake City County. "Blueprint Jordan River." Blueprint Jordan River. Salt Lake City County, Dec. 2008. Web. 01 Mar. 2016. http://www.slco.org/blueprint/.
+3.	Utah Clean Water. "Jordan River Watershed." Utah's Water Quality. Utah Clean Water, 2015. Web. 04 May 2016. <http://www.utahcleanwater.org/jordan-river-watershed.html>.
+4.	Salt Lake City County. "Watershed Planning and Restoration Program." Water Quality. Salt Lake City County, n.d. Web. 01 Mar. 2016. http://slco.org/watershed/wtrQual/wqBenificial.html. 
+5.	Salt Lake City County. "Flood Control Engineering." Real-time Streamflow Totals-Flood Control. Salt Lake City County, n.d. Web. 01 Mar. 2016. http://slco.org/flood-control/real-time-streamflow-totals/.  
 6.	Sieber, Jack, and David Purkey. Water Evaluation And Planning System User Guide. Somerville, MA: Stockholm Environment Institute, U.S. Center, Aug. 2015. PDF.  
-7.	Benoit, Anthony G. "ENV 2101 - The Streeter-Phelps Equation." ENV 2101 Principles of Environmental Engineering. Environmental Engineering Technology at Three Rivers Community College, 04 June 2010. Web. 25 Feb. 2016. <http://environmentalet.hypermart.net/env2101/sagcurve.htm>.  
-8.      http://www.wrcc.dri.edu/htmlfiles/westcomp.dp.html
-9.      http://www.utahcleanwater.org/jordan-river-watershed.html
+7.	Bennoit, Anthoney. "ENV 2101 - The Streeter-Phelps Equation." ENV 2101 - The Streeter-Phelps Equation. N.p., 4 June 2010. Web. 04 May 2016. <http://environmentalet.hypermart.net/env2101/sagcurve.htm>.<http://environmentalet.hypermart.net/env2101/sagcurve.htm>.  
+8.      USGS. "Beta Version 4 Has Arrived!" Welcome to StreamStats! USGS, 24 Mar. 2016. Web. 04 May 2016. <http://water.usgs.gov/osw/streamstats/>.
+9.      USGS StreamstatsWayne, Graham P. The Beginner's Guide to Representative Concentration Pathways. N.p.: n.p., 2013. Print.
+10.     Goharian, Erfan, Class 24: Create a WEAP Model. University of Utah. December 1, 2015.
+11.     Ambient Water Quality Monitoring System (AWQMS) User Guide. N.p.: Goldsystems, 18 June 2013. PDF.
+12.     Scripps Institiutuion of Oceanography. "Downscaled CMIP3 and CMIP5 Climate and Hydrology Projections." Downscaled    CMIP3 and CMIP5 Climate and Hydrology Projections. N.p., 25 July 2014. Web. 04 May 2016. <http://gdo-dcp.ucllnl.org/downscaled_cmip_projections/dcpInterface.html>.
+13.     McNoldy, Brian. "Temperature, Dewpoint, and Relative Humidity Calculator." Calculate Temperature, Dewpoint, or Relative Humidity. N.p., n.d. Web. 04 May 2016. <http://andrew.rsmas.miami.edu/bmcnoldy/Humidity.html>.
 
 # Appendix
 
