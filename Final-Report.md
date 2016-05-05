@@ -132,8 +132,8 @@ BOD removal and the BOD removal rate are calculated in Equations 4 and 5. These 
 **Equation 4: BOD Removal**  
 ![](https://github.com/beeveegee/JordanRiver/blob/master/Images/Final%20Paper/BODRemoval.PNG)  
 
-**Equation 5: BOD Removal Rate**  
-![](https://github.com/beeveegee/JordanRiver/blob/master/Images/Final%20Paper/kbod.PNG)  
+**Equation 5: BOD Removal Rate**    
+![](https://github.com/beeveegee/JordanRiver/blob/master/Images/Final%20Paper/kbod.PNG)   
 
 ### Schematic
 
@@ -214,7 +214,7 @@ Where in Equation 2 and 3 OS is Oxygen Saturation and T is water temperature. Co
 **Equation 4: BOD Removal**  
 ![](https://github.com/beeveegee/JordanRiver/blob/master/Images/Final%20Paper/BODRemoval.PNG)  
 
-Where krBOD is represented in Equation 5: Removal Rate.
+Where krBOD is represented in Equation 5: Removal Rate.  
 ![](https://github.com/beeveegee/JordanRiver/blob/master/Images/Final%20Paper/kbod.PNG)  
 
 The removal rate is influenced by multiple factors: temperature (T), settling velocity of the particles (s), and water depth (H). 
