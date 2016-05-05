@@ -110,7 +110,7 @@ The climate data needed for the WEAP model included air temperature, wind speed,
 
 The downloaded data included minimum air temperature, maximum air temperature, wind speed, and precipitation. The average air temperature was calculated between the minimum and maximum, and the relative humidity was calculated using the August-Roche-Magnus approximation [11]. The datasets were converted to csv files with a format compatible with WEAP. These csv files are located here.
 
-![](https://github.com/beeveegee/JordanRiver/blob/master/Images/Final%20Paper/ProjectedData_Chart.jpg)  
+![](https://github.com/beeveegee/JordanRiver/blob/master/Images/Final%20Paper/ProjectedData_Chart.jpg)    
 Figure 6: RCP Scenarios  
 
 ## WEAP Model
@@ -118,34 +118,32 @@ Figure 6: RCP Scenarios
 ### Calculations
 The water quality constituents BOD, DO, and water temperature were modeled in all of the streams. The BOD and DO model require water temperature to have data inputted or modeled in WEAP. To model in WEAP, wind speed, air temperature, and humidity needed to be added into the model. Once added, the water temperature was calculated using simple mixing, a weighted average of water temperature of all flows such as groundwater, return flows, tributaries, and flows from upstream. If no temperature data is provided, it is calculated with the WEAP Temperature Model defined by Equation [1]. The equation is repeated and defined in [Appendix: Equations.](#equations)
 
-Equation [1]: Water Temperature
-* insert Equation 1 image
+Equation [1]: Water Temperature  
+![](https://github.com/beeveegee/JordanRiver/blob/master/Images/Final%20Paper/WaterTempEqn.PNG)  
 
 With water temperature, BOD and DO were modeled within the program using Equation [2] and [3]. The following equations are repeated and defined in [Appendix: Equations.](#equations) Equation [2] is used to find the oxygen saturation for each segment which is estimated based on a function of water temperature. The Streeter-Phelps model, Equation [3] is used to calculate the oxygen concentrations from point source loads of BOD. In general, the Streeter-Phelps model for DO is more sensitive to changes in temperature than it is to changes in BOD. 
 
-Equation [2]: Oxygen Saturation
-* insert Equation 2 image
+Equation [2]: Oxygen Saturation  
+![](https://github.com/beeveegee/JordanRiver/blob/master/Images/Final%20Paper/OxygenSaturationEqn.PNG)  
 
-Equation [3]: Streeter-Phelps Model
-* insert Equation 3 image
+Equation [3]: Streeter-Phelps Model  
+![](https://github.com/beeveegee/JordanRiver/blob/master/Images/Final%20Paper/ModifiedStreeter.PNG)  
 
-BOD removal and the BOD removal rate are calculated in Equations [4] and [5]. These equations are repeated and defined in [Appendix: Equations.](#equations)
+BOD removal and the BOD removal rate are calculated in Equations [4] and [5]. These equations are repeated and defined in [Appendix: Equations.](#equations)  
 
-Equation [4]: BOD Removal
-* insert Equation 4 image
+Equation [4]: BOD Removal  
+![](https://github.com/beeveegee/JordanRiver/blob/master/Images/Final%20Paper/BODRemoval.PNG)  
 
-Equation [5]: BOD Removal Rate
-* insert Equation 5 image
-
-
-
+Equation [5]: BOD Removal Rate  
+![](https://github.com/beeveegee/JordanRiver/blob/master/Images/Final%20Paper/kbod.PNG)  
 
 ### Schematic
 
-The Jordan River Basin has been simplified to streamline the water quality modeling in WEAP. The basic structure of the model was developed using a shapefile of the major streams in Salt Lake County. This base model included eight catchments, eight rivers, one demand node and one wastewater treatment plant as shown in [Figure ___.](#label-me)
+The Jordan River Basin has been simplified to streamline the water quality modeling in WEAP. The basic structure of the model was developed using a shapefile of the major streams in Salt Lake County. This base model included eight catchments, eight rivers, one demand node and one wastewater treatment plant as shown in Figure 8.
 
-Figure ___: WEAP Schematic of Jordan River Basin
-* insert image of figure
+![](https://github.com/beeveegee/JordanRiver/blob/master/Images/Final%20Paper/Schematic.png)  
+Figure 8: WEAP Schematic of Jordan River Basin  
+
 
 Assumptions were made based on the scope of the problem to allow for these modifications to create the structure. Central Valley is located at the downstream end of Mill Creek. This effluent is the only point source in this analysis. To account for the other point sources within the basin, the historical BOD data was applied as headflow concentrations for each reach. This would allow for the climate change scenarios to effect the BOD model calculations for the entire reach.
  
@@ -164,12 +162,11 @@ After running the model, the results were reviewed in detail. It was determined 
  
 Figure 9 and Figure 10 represents the BOD and DO levels in the Jordan River just downstream of the confluence with Mill Creek. This region was chosen as the BOD concentration will be at its peak near the effluent of the wastewater treatment plant. 
 
-[image of graph]
-Figure 8: BOD in  the Jordan River: RCP2.6 vs. RCP8.5
+![](https://github.com/beeveegee/JordanRiver/blob/master/Images/Final%20Paper/RCPBOD.jpg)  
+Figure 8: BOD in  the Jordan River: RCP2.6 vs. RCP8.5  
 
-
-[image of graph]
-Figure 9: DO in the Jordan River: RCP2.6 vs RCP8.5
+![](https://github.com/beeveegee/JordanRiver/blob/master/Images/Final%20Paper/RCPDO.jpg)  
+Figure 9: DO in the Jordan River: RCP2.6 vs RCP8.5  
 
 The remaining results are listed in the [Appendix: Additional Results.](#additional-results) These results include comparing the BOD and DO levels between RCP scenarios to their sub scenario that has the adjusted BOD effluent concentration standard changed. In addition, DO and BOD levels between the RCP 2.6 and RCP 8.5 was plotted to display the impact that climate change has on the Jordan River. 
 
