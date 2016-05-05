@@ -48,14 +48,14 @@ Table 1. Classification of Beneficial Uses[4]
 | Class 3D | Protected for waterfowl, shore birds and other water-oriented wildlife not included in classes 3A, 3B, or 3C, including the necessary aquatic organisms in their food chain |  
 | Class 4 | Protected for agricultural uses including irrigation of crops and stock watering |  
 
-The Jordan River was divided into eight water quality segments referred to as DWQ segments. Figure 2 in the Appendix shows the layout of the segments as well as the constituents that violate water quality regulations.  From the Jordan River TMDL, Figure 3 includes more detail of how these constituents affect the DWQ segments along the river. Dissolved oxygen affect Class 3B and 3C activities for DWQ segments 1 through 3.  
+The Jordan River was divided into eight water quality segments referred to as DWQ segments. Figure 2 in the Appendix shows the layout of the segments as well as the constituents that violate water quality regulations.  From the Jordan River TMDL, table 2 includes more detail of how these constituents affect the DWQ segments along the river. Dissolved oxygen affect Class 3B and 3C activities for DWQ segments 1 through 3.  
 
 ![Figure 2](https://github.com/beeveegee/JordanRiver/blob/master/Images/TMDL%20impairments.png "Figure 2")  
 Figure 2. Location of DWQ segments and corresponding pollutant of concern  
 
-![Figure 3](https://github.com/beeveegee/JordanRiver/blob/master/Images/Impaired%20Beneficial%20Uses.png "Figure 3")  
-Figure 3. DWQ segments of Jordan River with corresponding impaired beneficial uses [1]   
-
+Table 2. DWQ segments of Jordan River with corresponding impaired beneficial uses [1]  
+![Table 2](https://github.com/beeveegee/JordanRiver/blob/master/Images/Impaired%20Beneficial%20Uses.png "Table 2")  
+ 
 The stakeholder’s objectives as listed in the Jordan River TMDL were the following: 
  * “The purpose of this TMDL study is to define water quality endpoints that will restore the aquatic life beneficial use to segments impaired by OM and resultant low DO based upon the best information available.”  
  * “Future studies are needed to help refine our understanding of OM sources, loading and habitat limitations to the Jordan River.”  
@@ -72,22 +72,22 @@ For the purposes of this project, the Stockholm Environment Institute’s Water 
 ## Data Collection
 
 ### Catchment Areas  
-The catchments are used to determine how much runoff from the precipitation data is contributed to the streamflow of the river. Areas for each catchment were developed using the online USGS Streamstats program.  Headflows for each stream were derived from data available on the Salt Lake County Flood Control website, where average monthly flows are available. Including headflows for each stream in the model helped to reduce the number of errors WEAP was generating. These headflows are shown in table 2. Crop coefficients are listed in table 3.
+The catchments are used to determine how much runoff from the precipitation data is contributed to the streamflow of the river. Areas for each catchment were developed using the online USGS Streamstats program.  Headflows for each stream were derived from data available on the Salt Lake County Flood Control website, where average monthly flows are available. Including headflows for each stream in the model helped to reduce the number of errors WEAP was generating. These headflows are shown in table 3. Crop coefficients are listed in table 4.
 
-![](https://github.com/beeveegee/JordanRiver/blob/master/Images/Final%20Paper/Flowlocations.png)  
+![Figure 3](https://github.com/beeveegee/JordanRiver/blob/master/Images/Final%20Paper/Flowlocations.png, "Figure 3")  
 Figure 3: Average Monthly Flows
 
-Table 2: Headflows  
-![](https://github.com/beeveegee/JordanRiver/blob/master/Images/Final%20Paper/Table%202%20Headflows.png)  
+Table 3: Headflows  
+![Table 3](https://github.com/beeveegee/JordanRiver/blob/master/Images/Final%20Paper/Table%202%20Headflows.png "Table 3")  
 
-Table 3: Crop Coefficients
-![](https://github.com/beeveegee/JordanRiver/blob/master/Images/Final%20Paper/Table%203%20Crop%20Coeff.png)  
+Table 4: Crop Coefficients
+![Table 4](https://github.com/beeveegee/JordanRiver/blob/master/Images/Final%20Paper/Table%203%20Crop%20Coeff.png "Table 4")  
 
 ### Streams
-A shapefile was imported into WEAP from GIS to accurately portray the lengths and confluences of each stream. The eight streams that were modeled and their defining factors are listed in Table 4 below.  
+A shapefile was imported into WEAP from GIS to accurately portray the lengths and confluences of each stream. The eight streams that were modeled and their defining factors are listed in Table 5 below.  
 
-Table 4: Stream Data  
-![](https://github.com/beeveegee/JordanRiver/blob/master/Images/Final%20Paper/Table%204%20Stream%20Data.png)  
+Table 5: Stream Data  
+![Table 5](https://github.com/beeveegee/JordanRiver/blob/master/Images/Final%20Paper/Table%204%20Stream%20Data.png "Table 5")  
 
 ### Channel Geometry  
 Water quality modeling in WEAP requires a description of the channel geometry. The standard format for this data in WEAP is a flow-depth-width curve. These curves were developed using channel cross sections from UDOT bridge inspections. The latest available cross section was used for each stream where data was available and the program hydraulic toolbox was used to generate the curves using an assumed slope of 0.5% in most cases. Total reach lengths were calculated using ArcGIS, along with stream data downloaded from the Utah Automated Geographic Reference Center (AGRC).  
@@ -98,10 +98,10 @@ The historical Jordan River quality data was obtained through the Ambient Water 
 ![](https://github.com/beeveegee/JordanRiver/blob/master/Images/Final%20Paper/GoogleE_BODStations.png)  
 Figure 4: AWQMS BOD data points  
 
-Table 5 below is a summary of the BOD data collected from the AWQMS. These data points were entered as BOD headflow concentrations in WEAP.  
+Table 6 below is a summary of the BOD data collected from the AWQMS. These data points were entered as BOD headflow concentrations in WEAP.  
 
-Table 5: AWQMS BOD Data  
-![](https://github.com/beeveegee/JordanRiver/blob/master/Images/Final%20Paper/Table%205%20BOD.png)  
+Table 6: AWQMS BOD Data  
+![Table 6](https://github.com/beeveegee/JordanRiver/blob/master/Images/Final%20Paper/Table%205%20BOD.png "Table 6")  
 
 ### Projected Data  
 In order to analyze climate change scenarios using WEAP, projected data from the Intergovernmental Panel on Climate Change (IPCC) were used in the model. The IPCC developed four different Representative Concentration Pathway (RCP) scenarios in order to address the varying effects of greenhouse gas emissions as shown in Figure 5.   The IPCC came up with four main RCP scenarios, RCP8.5, RCP6, RCP4.5 and RCP2.6. “The RCP are based on assumptions about economic activity, energy sources, population growth and other socio-economic factors”[10].For the purposes of the WEAP analysis only RCP2.6 and RCP8.5 were considered. RCP2.6 assumes a minimal amount of climate change (temperature < 2ºC) while RCP8.5 is an extreme of global climate change(temperature > 4.9ºC).  
