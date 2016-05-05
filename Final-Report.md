@@ -119,7 +119,7 @@ Figure 6: RCP Scenarios
 The water quality constituents BOD, DO, and water temperature were modeled in all of the streams. The BOD and DO model require water temperature to have data inputted or modeled in WEAP. To model in WEAP, wind speed, air temperature, and humidity needed to be added into the model. Once added, the water temperature was calculated using simple mixing, a weighted average of water temperature of all flows such as groundwater, return flows, tributaries, and flows from upstream. If no temperature data is provided, it is calculated with the WEAP Temperature Model defined by Equation [1]. The equation is repeated and defined in [Appendix: Equations.](#equations)
 
 Equation [1]: Water Temperature  
-![](https://github.com/beeveegee/JordanRiver/blob/master/Images/Final%20Paper/WaterTempEqn.PNG)  
+![Equation 1](https://github.com/beeveegee/JordanRiver/blob/master/Images/Final%20Paper/WaterTempEqn.PNG)  
 
 With water temperature, BOD and DO were modeled within the program using Equation [2] and [3]. The following equations are repeated and defined in [Appendix: Equations.](#equations) Equation [2] is used to find the oxygen saturation for each segment which is estimated based on a function of water temperature. The Streeter-Phelps model, Equation [3] is used to calculate the oxygen concentrations from point source loads of BOD. In general, the Streeter-Phelps model for DO is more sensitive to changes in temperature than it is to changes in BOD. 
 
