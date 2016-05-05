@@ -170,7 +170,7 @@ Figure 9: DO in the Jordan River: RCP2.6 vs RCP8.5
 The remaining results are listed in the [Appendix: Additional Results.](#additional-results) These results include comparing the BOD and DO levels between RCP scenarios to their sub scenario that has the adjusted BOD effluent concentration standard changed. In addition, DO and BOD levels between the RCP 2.6 and RCP 8.5 was plotted to display the impact that climate change has on the Jordan River. 
 
 # Discussion
-To showcase the effects of the climate change scenario had on the Jordan River, [Figure 10](#Figure-10) was created. This relative comparison of water temperature between RCP 2.6 (top) and RCP 8.5 (bottom) shows how RCP 2.6 peaks and starts to decline while the RCP 8.5 scenario is steadily increasing. 
+To showcase the effects of the climate change scenario had on the Jordan River, [Figure 10](#figure10) was created. This relative comparison of water temperature between RCP 2.6 (top) and RCP 8.5 (bottom) shows how RCP 2.6 peaks and starts to decline while the RCP 8.5 scenario is steadily increasing. 
 
 The analyses of the results were separated to compare each individual scenario to their corresponding BOD effluent change scenario. [Figure 11](#additional-results) is a graph of BOD concentration in the Jordan River based on the two scenarios RCP 2.6 and 2.6 BOD 15. This graph shows how the effluent change of 15 mg/L decreases the BOD in the Jordan River near the effluent by approximately 0.3 mg/L across the time frame. This result is also reciprocated in [Figure 12](#additional-results), a graph of RCP 8.5 and 8.5 BOD 15. 
 
@@ -219,8 +219,8 @@ The removal rate is influenced by multiple factors: temperature (T), settling ve
 
 ## Additional Results
 
-![](https://github.com/beeveegee/JordanRiver/blob/master/Images/Final%20Paper/RelTemp.jpg)  
-###Figure 10  Relative graph of Water Temperature: RCP 2.6 vs. RCP 8.5  
+![](https://github.com/beeveegee/JordanRiver/blob/master/Images/Final%20Paper/RelTemp.jpg)<a name="figure10"></a>  
+Figure 10  Relative graph of Water Temperature: RCP 2.6 vs. RCP 8.5  
 
 ![](https://github.com/beeveegee/JordanRiver/blob/master/Images/Final%20Paper/2.6BOD.jpg)  
 Figure 11: Graph of BOD: RCP 2.6 vs. 2.6 BOD 15  
