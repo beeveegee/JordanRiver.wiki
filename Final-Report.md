@@ -219,7 +219,7 @@ The removal rate is influenced by multiple factors: temperature (T), settling ve
 
 ## Additional Results
 
-![](https://github.com/beeveegee/JordanRiver/blob/master/Images/Final%20Paper/RelTemp.jpg)<a name="figure10"></a>  
+<a name="figure10"></a>![](https://github.com/beeveegee/JordanRiver/blob/master/Images/Final%20Paper/RelTemp.jpg)  
 Figure 10  Relative graph of Water Temperature: RCP 2.6 vs. RCP 8.5  
 
 ![](https://github.com/beeveegee/JordanRiver/blob/master/Images/Final%20Paper/2.6BOD.jpg)<a name="figure11"></a>  
