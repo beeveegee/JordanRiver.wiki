@@ -74,7 +74,7 @@ For the purposes of this project, the Stockholm Environment Institute’s Water 
 ### Catchment Areas  
 The catchments are used to determine how much runoff from the precipitation data is contributed to the streamflow of the river. Areas for each catchment were developed using the online USGS Streamstats program.  Headflows for each stream were derived from data available on the Salt Lake County Flood Control website, where average monthly flows are available. Including headflows for each stream in the model helped to reduce the number of errors WEAP was generating. These headflows are shown in table 3. Crop coefficients are listed in table 4.
 
-![Figure 3](https://github.com/beeveegee/JordanRiver/blob/master/Images/Final%20Paper/Flowlocations.png, "Figure 3")  
+![Figure 3](https://github.com/beeveegee/JordanRiver/blob/master/Images/Final%20Paper/Flowlocations.png "Figure 3")  
 Figure 3: Average Monthly Flows
 
 Table 3: Headflows  
