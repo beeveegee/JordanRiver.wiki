@@ -144,7 +144,6 @@ The Jordan River Basin has been simplified to streamline the water quality model
 ![](https://github.com/beeveegee/JordanRiver/blob/master/Images/Final%20Paper/Schematic.png)  
 Figure 8: WEAP Schematic of Jordan River Basin  
 
-
 Assumptions were made based on the scope of the problem to allow for these modifications to create the structure. Central Valley is located at the downstream end of Mill Creek. This effluent is the only point source in this analysis. To account for the other point sources within the basin, the historical BOD data was applied as headflow concentrations for each reach. This would allow for the climate change scenarios to effect the BOD model calculations for the entire reach.
  
 The two main reservoirs in Parleys Canyon, Mountain Dell and Little Dell, were not included in the model to facilitate basic water quality modeling in the streams. To accommodate this change, the demand node consumed 0% of the water. This allowed for maximum capacity of flow into the wastewater treatment plant, creating a worst case scenario of BOD concentration. Without the reservoirs, the diversion was unnecessary and removed from the model. 
@@ -171,7 +170,7 @@ Figure 9: DO in the Jordan River: RCP2.6 vs RCP8.5
 The remaining results are listed in the [Appendix: Additional Results.](#additional-results) These results include comparing the BOD and DO levels between RCP scenarios to their sub scenario that has the adjusted BOD effluent concentration standard changed. In addition, DO and BOD levels between the RCP 2.6 and RCP 8.5 was plotted to display the impact that climate change has on the Jordan River. 
 
 # Discussion
-To showcase the effects of the climate change scenario had on the Jordan River, [Figure 10](#Figure-10:-Relative-graph-of-Water-Temperature:-RCP-2.6-vs.-RCP 8.5) was created. This relative comparison of water temperature between RCP 2.6 (top) and RCP 8.5 (bottom) shows how RCP 2.6 peaks and starts to decline while the RCP 8.5 scenario is steadily increasing. 
+To showcase the effects of the climate change scenario had on the Jordan River, [Figure 10](#Figure-10) was created. This relative comparison of water temperature between RCP 2.6 (top) and RCP 8.5 (bottom) shows how RCP 2.6 peaks and starts to decline while the RCP 8.5 scenario is steadily increasing. 
 
 The analyses of the results were separated to compare each individual scenario to their corresponding BOD effluent change scenario. [Figure 11](#additional-results) is a graph of BOD concentration in the Jordan River based on the two scenarios RCP 2.6 and 2.6 BOD 15. This graph shows how the effluent change of 15 mg/L decreases the BOD in the Jordan River near the effluent by approximately 0.3 mg/L across the time frame. This result is also reciprocated in [Figure 12](#additional-results), a graph of RCP 8.5 and 8.5 BOD 15. 
 
@@ -221,7 +220,8 @@ The removal rate is influenced by multiple factors: temperature (T), settling ve
 ## Additional Results
 
 ![](https://github.com/beeveegee/JordanRiver/blob/master/Images/Final%20Paper/RelTemp.jpg)  
-###Figure 10: Relative graph of Water Temperature: RCP 2.6 vs. RCP 8.5  
+#####Figure 10
+Relative graph of Water Temperature: RCP 2.6 vs. RCP 8.5  
 
 ![](https://github.com/beeveegee/JordanRiver/blob/master/Images/Final%20Paper/2.6BOD.jpg)  
 Figure 11: Graph of BOD: RCP 2.6 vs. 2.6 BOD 15  
