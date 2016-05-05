@@ -108,7 +108,7 @@ In order to analyze climate change scenarios using WEAP, projected data from the
 
 The climate data needed for the WEAP model included air temperature, wind speed, precipitation, and relative humidity. Average monthly data was downloaded from the downscaled CMIP5 climate and hydrology projections website, and sorted using an R script. Data was obtained for two locations, Parleys and the Salt Lake City Airport. The climate data from Salt Lake City Airport was used for the Jordan River and City Creek, and the data for Parleys was used for the rest of the mountainous streams.  
 
-The downloaded data included minimum air temperature, maximum air temperature, wind speed, and precipitation. The average air temperature was calculated between the minimum and maximum, and the relative humidity was calculated using the August-Roche-Magnus approximation [11]. The datasets were converted to csv files with a format compatible with WEAP. These csv files are located here.
+The downloaded data included minimum air temperature, maximum air temperature, wind speed, and precipitation. The average air temperature was calculated between the minimum and maximum, and the relative humidity was calculated using the August-Roche-Magnus approximation [11]. The datasets were converted to csv files with a format compatible with WEAP. These csv files are located [here](https://github.com/beeveegee/JordanRiver/tree/master/Data/Projected%20Climate%20Data).
 
 ![](https://github.com/beeveegee/JordanRiver/blob/master/Images/Final%20Paper/ProjectedData_Chart.jpg)    
 Figure 6: RCP Scenarios  
