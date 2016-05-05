@@ -229,16 +229,16 @@ The removal rate is influenced by multiple factors: temperature (T), settling ve
 ## Additional Results
 
 <a name="figure10"></a>![](https://github.com/beeveegee/JordanRiver/blob/master/Images/Final%20Paper/RelTemp.jpg)  
-Figure 10  Relative graph of Water Temperature: RCP 2.6 vs. RCP 8.5  
+**Figure 10  Relative graph of Water Temperature: RCP 2.6 vs. RCP 8.5**  
 
 <a name="figure11"></a>![](https://github.com/beeveegee/JordanRiver/blob/master/Images/Final%20Paper/2.6BOD.jpg)  
-Figure 11: Graph of BOD: RCP 2.6 vs. 2.6 BOD 15  
+**Figure 11: Graph of BOD: RCP 2.6 vs. 2.6 BOD 15**  
 
 <a name="figure12"></a>![](https://github.com/beeveegee/JordanRiver/blob/master/Images/Final%20Paper/8.5BOD.jpg)  
-Figure 12: Graph of BOD: RCP8.5 vs. 8.5 BOD 15  
+**Figure 12: Graph of BOD: RCP8.5 vs. 8.5 BOD 15**  
 
 <a name="figure13"></a>![](https://github.com/beeveegee/JordanRiver/blob/master/Images/Final%20Paper/2.6DO.jpg)  
-Figure 13: Graph of DO: RCP 2.6 vs. 2.6 BOD 15  
+**Figure 13: Graph of DO: RCP 2.6 vs. 2.6 BOD 15**  
 
 <a name="figure14"></a>![](https://github.com/beeveegee/JordanRiver/blob/master/Images/Final%20Paper/8.5DO.jpg)  
-Figure 14: Graph of DO: RCP8.5 vs. 8.5 BOD 15  
+**Figure 14: Graph of DO: RCP8.5 vs. 8.5 BOD 15**  
