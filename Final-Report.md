@@ -136,10 +136,10 @@ With water temperature, BOD and DO were modeled within the program using Equatio
 
 BOD removal and the BOD removal rate are calculated in Equations 4 and 5. These equations are repeated and defined in [Appendix: Equations.](#equations)  
 
-**Equation 4: BOD Removal**
+**Equation 4: BOD Removal**  
 ![](https://github.com/beeveegee/JordanRiver/blob/master/Images/Final%20Paper/BODRemoval.PNG)  
 
-**Equation 5: BOD Removal Rate**
+**Equation 5: BOD Removal Rate**  
 ![](https://github.com/beeveegee/JordanRiver/blob/master/Images/Final%20Paper/kbod.PNG)  
 
 ### Schematic
