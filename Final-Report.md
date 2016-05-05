@@ -12,7 +12,7 @@
   * [WEAP Model](#weap-model)
     * [Calculations](#calculations)
     * [Schematic](#schematic)
-    * [Current Account and Scenarios](#current-account-and-scenarios)
+    * [Current Account and Scenarios](#current-accounts-and-scenarios)
 * [Results](#results)
 * [Discussion](#discussion)    
 * [Conclusion](#conclusion)
